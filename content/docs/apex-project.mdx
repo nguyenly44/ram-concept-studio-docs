@@ -1,0 +1,20 @@
+---
+title: Tệp .cpt & .apex + Đồng bộ RAM
+description: Cách file .apex tự động ghi nhớ mọi dữ liệu mở rộng cùng thư mục với file RAM .cpt
+---
+
+<Mindmap
+  src="/images/mindmap-apex.svg"
+  alt="Mindmap file .cpt và .apex"
+  caption="Mỗi file RAM (.cpt) luôn đi kèm 1 file .apex cùng thư mục."
+/>
+
+## Nguyên tắc đơn giản
+
+- **Mở dự án**: Luôn mở file **`.cpt`** như bình thường.
+- **Đã có `.apex` cùng thư mục**: Tự động đọc luôn (giữ nguyên Markup, Component Rebar, Dim, Mặt cắt, Màu sàn).
+- **Chưa có `.apex`**: Coi là dự án mới và tự tạo file `.apex` mới ngay cạnh file `.cpt`.
+
+<Callout title="Khi gửi file cho đồng nghiệp">
+  Gửi kèm **cả 2 file** `.cpt` và `.apex` trong cùng một thư mục để người nhận mở lên thấy đầy đủ Markup, thép và mặt cắt.
+</Callout>

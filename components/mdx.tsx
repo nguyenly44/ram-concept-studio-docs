@@ -1,0 +1,53 @@
+import defaultMdxComponents from 'fumadocs-ui/mdx';
+import type { MDXComponents } from 'mdx/types';
+import type { ReactNode } from 'react';
+import { basePath } from '@/lib/shared';
+
+export function Mindmap({
+  src,
+  alt,
+  caption,
+}: {
+  src: string;
+  alt: string;
+  caption?: string;
+}) {
+  const fullSrc = src.startsWith('/') ? `${basePath}${src}` : src;
+  return (
+    <figure className="my-6 rounded-xl border border-fd-border bg-fd-card/70 p-4 text-center shadow-xs">
+      <img
+        src={fullSrc}
+        alt={alt}
+        className="mx-auto w-full max-w-4xl rounded-lg"
+      />
+      {caption && (
+        <figcaption className="mt-2.5 text-xs text-fd-muted-foreground">
+          {caption}
+        </figcaption>
+      )}
+    </figure>
+  );
+}
+
+export function Kbd({ children }: { children: ReactNode }) {
+  return (
+    <kbd className="inline-flex items-center justify-center rounded-md border border-fd-border border-b-2 bg-fd-muted px-1.5 py-0.5 font-mono text-xs font-bold text-fd-foreground">
+      {children}
+    </kbd>
+  );
+}
+
+export function getMDXComponents(components?: MDXComponents) {
+  return {
+    ...defaultMdxComponents,
+    Mindmap,
+    Kbd,
+    ...components,
+  } satisfies MDXComponents;
+}
+
+export const useMDXComponents = getMDXComponents;
+
+declare global {
+  type MDXProvidedComponents = ReturnType<typeof getMDXComponents>;
+}

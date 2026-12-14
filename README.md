@@ -1,27 +1,47 @@
-# RAM Concept Hybrid Studio — User Guide (VitePress + GitHub Pages)
+# docs-fuma
 
-## Local Development
+This is a Next.js application generated with
+[Create Fumadocs](https://github.com/fuma-nama/fumadocs).
 
-```powershell
-npm.cmd install
-npm.cmd run docs:dev
+It is a Next.js app with [Static Export](https://nextjs.org/docs/app/guides/static-exports) configured.
+
+Run development server:
+
+```bash
+npm run dev
+# or
+pnpm dev
+# or
+yarn dev
 ```
 
-## Production Build
+Open http://localhost:3000 with your browser to see the result.
 
-```powershell
-npm.cmd run docs:build
-```
+## Explore
 
-## Deploy to a New GitHub Pages Repo
+In the project, you can see:
 
-1. Create a new empty repository on GitHub (e.g. `ram-concept-studio-docs`).
-2. Run inside `docs-site/`:
+- `lib/source.ts`: Code for content source adapter, [`loader()`](https://fumadocs.dev/docs/headless/source-api) provides the interface to access your content.
+- `lib/layout.shared.tsx`: Shared options for layouts, optional but preferred to keep.
 
-```powershell
-git remote add origin https://github.com/<your-username>/ram-concept-studio-docs.git
-git push -u origin main
-```
+| Route                     | Description                                            |
+| ------------------------- | ------------------------------------------------------ |
+| `app/(home)`              | The route group for your landing page and other pages. |
+| `app/docs`                | The documentation layout and pages.                    |
+| `app/api/search/route.ts` | The Route Handler for search.                          |
 
-3. On GitHub → **Settings → Pages → Source**, select **GitHub Actions**.
-4. The workflow `.github/workflows/deploy.yml` builds and publishes automatically to `https://<your-username>.github.io/ram-concept-studio-docs/`.
+### Fumadocs MDX
+
+Collections are defined with the [Macro API](https://fumadocs.dev/docs/mdx/macro) in `lib/source.ts`.
+
+Read the [Introduction](https://fumadocs.dev/docs/mdx) for further details.
+
+## Learn More
+
+To learn more about Next.js and Fumadocs, take a look at the following
+resources:
+
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js
+  features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- [Fumadocs](https://fumadocs.dev) - learn about Fumadocs
