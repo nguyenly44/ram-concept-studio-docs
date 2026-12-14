@@ -2,6 +2,28 @@
 @import 'fumadocs-ui/css/ocean.css';
 @import 'fumadocs-ui/css/preset.css';
 
+:root {
+  --fh-bg: #ffffff;
+  --fh-grid: #e3ebf6;
+  --fh-ink: #25282e;
+  --fh-muted: #636872;
+  --fh-hair: #d5d9df;
+  --fh-accent: #e5383f;
+  --fh-brand: #005a9e;
+  --fh-hl: #ffe872;
+}
+
+.dark {
+  --fh-bg: #0b1120;
+  --fh-grid: rgba(56, 189, 248, 0.08);
+  --fh-ink: #f1f5f9;
+  --fh-muted: #94a3b8;
+  --fh-hair: #1e293b;
+  --fh-accent: #fb7185;
+  --fh-brand: #38bdf8;
+  --fh-hl: rgba(250, 204, 21, 0.24);
+}
+
 html {
   scrollbar-gutter: stable;
 }
@@ -11,21 +33,145 @@ html > body[data-scroll-locked] {
   --removed-body-scroll-bar-size: 0px !important;
 }
 
-/* Make Sidebar section headings clearly stand out from child items */
+/* Engineering Graph-Paper Notebook Background (26px squared paper) */
+body.notebook-paper {
+  background-color: var(--fh-bg);
+  background-image:
+    linear-gradient(var(--fh-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--fh-grid) 1px, transparent 1px);
+  background-size: 26px 26px;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* FreeHand typography helpers */
+.font-hand {
+  font-family: var(--font-hand), 'Caveat', cursive;
+}
+
+.font-editorial {
+  font-family: var(--font-serif), 'Newsreader', Georgia, serif;
+}
+
+/* Tilted handwritten Hero H1 with circled accent word */
+.fh-hero-title {
+  font-family: var(--font-hand), 'Caveat', cursive;
+  font-weight: 700;
+  font-size: clamp(54px, 10vw, 124px);
+  line-height: 0.92;
+  color: var(--fh-ink);
+  transform: rotate(-1.6deg);
+}
+
+.fh-hero-title em {
+  font-style: normal;
+  color: var(--fh-accent);
+  position: relative;
+  display: inline-block;
+  padding-inline: 6px;
+}
+
+.fh-hero-title em svg {
+  position: absolute;
+  inset: -6% -14% -10% -14%;
+  width: 128%;
+  height: 118%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.fh-hero-title em ellipse {
+  fill: none;
+  stroke: var(--fh-accent);
+  stroke-width: 3.4;
+  vector-effect: non-scaling-stroke;
+  filter: url(#rough);
+}
+
+/* Yellow highlighter pen section title */
+.fh-section-title {
+  font-family: var(--font-hand), 'Caveat', cursive;
+  font-weight: 700;
+  font-size: clamp(34px, 4.4vw, 48px);
+  line-height: 1.05;
+  color: var(--fh-ink);
+  text-align: center;
+}
+
+.fh-section-title span {
+  background: linear-gradient(transparent 54%, var(--fh-hl) 54%);
+  padding-inline: 6px;
+  border-radius: 3px;
+}
+
+/* FreeHand brush-underlined CTA link */
+.fh-action-link {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: var(--font-hand), 'Caveat', cursive;
+  font-weight: 700;
+  font-size: clamp(28px, 3.6vw, 38px);
+  line-height: 1.05;
+  color: var(--fh-ink);
+  text-decoration: none;
+  transition: color 0.16s ease, transform 0.14s ease;
+}
+
+.fh-action-link:hover {
+  color: var(--fh-brand);
+  transform: translateY(-2px);
+}
+
+.fh-action-link svg.fh-stroke {
+  width: 108%;
+  height: 12px;
+  margin-top: -2px;
+  overflow: visible;
+}
+
+.fh-action-link svg.fh-stroke path {
+  fill: none;
+  stroke: url(#rpex-brush);
+  stroke-width: 5.5;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+  transition: stroke-width 0.18s ease;
+}
+
+.fh-action-link:hover svg.fh-stroke path {
+  stroke-width: 8;
+}
+
+/* Notebook paper figure card */
+.fh-paper-card {
+  background: var(--fh-bg);
+  border: 1px solid var(--fh-hair);
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+}
+
+/* ========================================================================= */
+/* FUMADOCS DOCS PAGES — Harmonize with the Engineering Notebook Aesthetic   */
+/* ========================================================================= */
+#nd-sidebar {
+  background-color: rgba(255, 255, 255, 0.92) !important;
+  backdrop-filter: blur(8px);
+}
+
+.dark #nd-sidebar {
+  background-color: rgba(11, 17, 32, 0.92) !important;
+}
+
 #nd-sidebar p {
   font-size: 11px !important;
   font-weight: 800 !important;
   text-transform: uppercase !important;
   letter-spacing: 0.08em !important;
-  color: #005a9e !important;
+  color: var(--fh-brand) !important;
   margin-top: 18px !important;
   margin-bottom: 6px !important;
   padding-top: 12px !important;
-  border-top: 1px solid var(--color-fd-border);
-}
-
-.dark #nd-sidebar p {
-  color: #38bdf8 !important;
+  border-top: 1px solid var(--fh-hair);
 }
 
 #nd-sidebar p:first-of-type {
@@ -34,17 +180,34 @@ html > body[data-scroll-locked] {
   border-top: none;
 }
 
-/* Indent child sidebar links slightly for clear visual hierarchy */
 #nd-sidebar a[data-active] {
   padding-left: 12px !important;
   font-size: 13.5px;
 }
 
-/* Simplify bottom Prev / Next navigation cards (keep clean title only, hide long descriptions) */
+/* Highlighted notebook headings inside /docs/ articles */
+article h1 {
+  font-family: var(--font-hand), 'Caveat', cursive;
+  font-size: clamp(38px, 4.5vw, 52px) !important;
+  line-height: 1.05 !important;
+  letter-spacing: -0.01em;
+}
+
+article h2 {
+  font-family: var(--font-hand), 'Caveat', cursive;
+  font-size: 32px !important;
+  line-height: 1.15 !important;
+  display: inline-block;
+  background: linear-gradient(transparent 58%, var(--fh-hl) 58%);
+  padding-inline: 4px;
+}
+
+/* Clean Prev / Next cards */
 article .grid.grid-cols-2 a p {
   display: none !important;
 }
 article .grid.grid-cols-2 a {
   padding-top: 12px !important;
   padding-bottom: 12px !important;
+  background-color: var(--fh-bg);
 }
