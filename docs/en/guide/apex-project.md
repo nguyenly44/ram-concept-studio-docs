@@ -1,22 +1,34 @@
 # .cpt & .apex Sidecar File + RAM Sync
 
-## What is a `.apex` File?
+Every PT slab project in RAM Concept Hybrid Studio uses a **paired-file architecture** that preserves your native `.cpt` file untouched while storing all extended detailing and workspace data in a human-readable `.apex` JSON file.
 
-RAM Concept `.cpt` files store structural analysis entities only. To preserve all detailing and workflow data without altering the native `.cpt` format, Studio pairs every `.cpt` model with a **`<model>.apex`** JSON file in the **same folder**.
+<figure class="doc-figure">
+  <img src="/images/apex-sync-flow.svg" alt="Paired .cpt and .apex Architecture and RAM Sync Pipeline" />
+  <figcaption>Data flow between native RAM Concept (.cpt), Studio sidecar (.apex), RAM Concept 2025 Engine, and Revit JSON export.</figcaption>
+</figure>
 
-### Stored in `.apex`
+## 1. Automatic Load & Create Rules
 
-| Category | Contents |
-|---|---|
-| **Markup & Review** | Markup sheets, Callouts, Revision Clouds, Arrows, Text Boxes, Stamps |
-| **Component Rebar** | Built-in & custom rebar component definitions + placed rebar groups |
-| **Plan Annotations** | Per-model Construction Lines (`RP`), Dimensions (`DI`), and User Notes |
-| **2D Section Cuts** | Saved sections (`A-A`, `B-B`, ...) and far-clip crop depths |
-| **Slab Colours** | Per-model slab thickness / TOC colour assignments |
-| **Unsynced RAM Changes** | Record of queued model edits waiting to be synced to RAM |
+1. Always open your project via the standard **`.cpt`** file (**File → Open .cpt**).
+2. Studio checks the **same directory** for a matching **`<model>.apex`** file:
+   - **`.apex` exists**: Loads `.cpt` and restores all Markups, Component Rebar, annotations, section cuts, and slab colours automatically.
+   - **`.apex` does not exist**: Treats the model as a new project and automatically creates `<model>.apex` alongside `.cpt`.
 
-## Load Behavior
+::: info Seamless Legacy Migration
+If a legacy `.markup.json` file is present in the same folder, Studio migrates it automatically into the new `.apex` file on first open.
+:::
 
-- Always open the `.cpt` file as usual.
-- If a matching `.apex` file exists in the same folder, Studio loads it automatically.
-- Otherwise, Studio initializes and writes a fresh `.apex` file next to the `.cpt`.
+## 2. What Is Stored in `.apex`
+
+| Category | Contents | Stored in `.cpt`? |
+|---|---|---|
+| **Markup Sheets & Review** | Sheets (`Top/Bottom/Shear/General`), Callouts, Revision Clouds, Arrows, Text, Stamps | No — `.apex` only |
+| **Component Rebar Library** | Built-in & custom rebar components (dimensions, hooks, bar ratio, dim/tag offsets) + placed clusters | No — `.apex` only |
+| **Plan Annotations** | Per-model Construction Lines (`RP`), Dimensions (`DI`), and User Notes | No — `.apex` only |
+| **2D Section Cuts** | Named sections (`A-A`, `B-B`, ...) and far-clip crop depths | No — `.apex` only |
+| **Slab Colours** | Per-model thickness / TOC colour scheme | No — `.apex` only |
+| **Unsynced RAM Changes** | Audit list of queued edits recorded while Auto-sync was off | Committed on **Sync** |
+
+::: warning Sharing Projects
+Keep both `Model.cpt` and `Model.apex` together in the same folder when sharing with teammates so all markups, sections, and rebar components load seamlessly.
+:::

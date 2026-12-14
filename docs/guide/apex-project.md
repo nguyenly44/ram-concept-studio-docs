@@ -1,23 +1,34 @@
 # Tệp .cpt, Tệp đồng hành .apex & Đồng bộ RAM
 
-## Tệp `.apex` là gì?
+Mỗi dự án sàn PT trong RAM Concept Hybrid Studio hoạt động theo mô hình **cặp tệp đồng hành** giúp bảo toàn tuyệt đối tệp `.cpt` gốc của Bentley đồng thời lưu trọn vẹn mọi dữ liệu triển khai nâng cao của Studio.
 
-RAM Concept `.cpt` chỉ lưu dữ liệu mô hình tính toán (sàn, cột, vách, cáp PT, tải trọng). Để không làm hỏng định dạng `.cpt` gốc nhưng vẫn giữ nguyên toàn bộ dữ liệu triển khai của Studio, mỗi mô hình `.cpt` sẽ đi kèm một tệp **`<ten-file>.apex`** (định dạng JSON UTF-8) nằm **cùng thư mục**.
+<figure class="doc-figure">
+  <img src="/images/apex-sync-flow.svg" alt="Kiến trúc cặp tệp .cpt và .apex cùng luồng đồng bộ RAM" />
+  <figcaption>Luồng dữ liệu giữa tệp mô hình RAM (.cpt), tệp đồng hành Studio (.apex), bộ máy RAM Concept 2025 và xuất JSON sang Revit.</figcaption>
+</figure>
 
-### Nội dung được lưu trong `.apex`
+## 1. Quy tắc tự động tạo & nạp tệp `.apex`
 
-| Nhóm dữ liệu | Chi tiết |
-|---|---|
-| **Markup & Review** | Toàn bộ Markup Sheets, ghi chú Callout, Revision Cloud, Arrow, Text, Stamp |
-| **Component Rebar** | Thư viện component thép tùy biến + tất cả cụm thép 2D đã đặt |
-| **Ghi chú mặt bằng** | Đường dựng (`RP`), kích thước (`DI`), ghi chú chữ (`User Notes`) theo từng dự án |
-| **Mặt cắt 2D** | Vị trí và phạm vi nhìn (Crop Box) của các mặt cắt `A-A`, `B-B`... |
-| **Màu sắc tiết diện sàn** | Bảng màu sàn theo chiều dày / cao độ mặt sàn (TOC) |
-| **Thay đổi chưa đồng bộ RAM** | Ghi nhận danh sách lệnh đang chờ trong hàng đợi khi tắt Auto-sync |
+1. Bạn luôn mở dự án bằng tệp **`.cpt`** như thông thường (**File → Mở tệp .cpt**).
+2. Studio tự động kiểm tra trong **cùng thư mục** xem có tệp **`<ten-file>.apex`** hay không:
+   - **Đã có `.apex`**: Studio nạp `.cpt` và đọc ngay `.apex` để khôi phục toàn bộ Markup, Component Rebar, đường dựng, Dim, mặt cắt 2D và màu sàn.
+   - **Chưa có `.apex`**: Studio coi đây là dự án mới, khởi tạo dữ liệu sạch và tự động tạo tệp `<ten-file>.apex` ngay cạnh `.cpt`.
 
-## Quy tắc nạp dự án
+::: info Tương thích ngược tự động
+Nếu thư mục dự án có tệp `.markup.json` từ phiên bản cũ, Studio sẽ tự động chuyển đổi (migrate) toàn bộ dữ liệu Markup sang tệp `.apex` mới trong lần mở đầu tiên.
+:::
 
-- Bạn luôn mở dự án bằng tệp **`.cpt`** như bình thường.
-- Nếu thư mục có tệp **`.apex`** trùng tên → Studio tự động đọc luôn.
-- Nếu thư mục chưa có **`.apex`** → Studio coi là mô hình mới và tự khởi tạo `.apex`.
-- Khi gửi dự án cho đồng nghiệp, hãy gửi kèm cả hai tệp `.cpt` và `.apex` để giữ nguyên toàn bộ Markup và Component Rebar.
+## 2. Những dữ liệu được lưu trong `.apex`
+
+| Nhóm dữ liệu | Chi tiết kỹ thuật | Lưu trong RAM `.cpt`? |
+|---|---|---|
+| **Markup Sheets & Review** | Danh sách Sheet (`Top/Bottom/Shear/General`), Callout, Revision Cloud, Arrow, Text, Stamp | Không — chỉ lưu trong `.apex` |
+| **Component Rebar Library** | Các component thép chuẩn & tự tạo (kích thước, móc, vị trí thanh, offset dim, tag) + toàn bộ cụm thép đã đặt | Không — chỉ lưu trong `.apex` |
+| **Ghi chú mặt bằng** | Đường dựng (`RP`), kích thước (`DI`), ghi chú chữ (`User Notes`) tách riêng theo từng dự án | Không — chỉ lưu trong `.apex` |
+| **Mặt cắt 2D** | Toàn bộ tuyến cắt `A-A`, `B-B`... cùng chiều sâu Crop Box | Không — chỉ lưu trong `.apex` |
+| **Màu sắc tiết diện sàn** | Bảng màu phân biệt chiều dày & cao độ mặt sàn (TOC) | Không — chỉ lưu trong `.apex` |
+| **Hàng đợi chưa đồng bộ RAM** | Ghi nhận danh sách lệnh đang chờ khi tắt Auto-sync để cảnh báo và tránh thất lạc | Đẩy vào `.cpt` khi bấm **Đồng bộ** |
+
+::: warning Khi chia sẻ dự án cho đồng nghiệp
+Hãy gửi kèm **cả 2 tệp** `TenDuAn.cpt` và `TenDuAn.apex` trong cùng một thư mục để người nhận mở lên thấy nguyên vẹn toàn bộ Markup, Mặt cắt và Component Rebar.
+:::

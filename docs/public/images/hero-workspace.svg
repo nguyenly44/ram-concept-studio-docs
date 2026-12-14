@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="960" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#005A9E"/>
+      <stop offset="55%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0F172A" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="540" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Main Window Frame -->
+  <g filter="url(#shadow)">
+    <rect x="24" y="20" width="912" height="500" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <!-- Top Accent -->
+    <path d="M24 32C24 25.37 29.37 20 36 20H924C930.63 20 936 25.37 936 32V34H24V32Z" fill="url(#accentGrad)"/>
+
+    <!-- Title Bar -->
+    <rect x="24" y="34" width="912" height="36" fill="#F1F5F9"/>
+    <line x1="24" y1="70" x2="936" y2="70" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="38" y="42" width="22" height="22" rx="5" fill="#005A9E"/>
+    <text x="49" y="57" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial" font-size="13" font-weight="700">R</text>
+    <rect x="72" y="43" width="215" height="20" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="82" y="57" fill="#334155" font-family="Segoe UI, Arial" font-size="10.5" font-weight="600">LEVEL_17_PT_SLAB.cpt + .apex</text>
+
+    <!-- Title Bar Right Controls: Auto, Sync, EN/VI, Guide -->
+    <rect x="615" y="42" width="26" height="22" rx="4" fill="#DBEAFE" stroke="#3B82F6"/>
+    <path d="M630 47L624 54H628L626 59L632 52H628L630 47Z" fill="#005A9E"/>
+    <rect x="647" y="42" width="76" height="22" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="685" y="56.5" text-anchor="middle" fill="#0F172A" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700">Sync (3)</text>
+    <rect x="729" y="42" width="52" height="22" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="755" y="56.5" text-anchor="middle" fill="#0F172A" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700">VI / EN</text>
+    <rect x="787" y="42" width="66" height="22" rx="4" fill="#EFF6FF" stroke="#93C5FD"/>
+    <text x="820" y="56.5" text-anchor="middle" fill="#005A9E" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700">Guide</text>
+    <rect x="859" y="42" width="64" height="22" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="891" y="56.5" text-anchor="middle" fill="#10B981" font-family="Segoe UI, Arial" font-size="10" font-weight="700">Headless</text>
+
+    <!-- Ribbon Strip -->
+    <rect x="24" y="70" width="912" height="58" fill="#FFFFFF"/>
+    <line x1="24" y1="128" x2="936" y2="128" stroke="#CBD5E1" stroke-width="1"/>
+    <!-- Tabs -->
+    <text x="42" y="86" fill="#64748B" font-family="Segoe UI" font-size="10.5">Structure</text>
+    <text x="102" y="86" fill="#64748B" font-family="Segoe UI" font-size="10.5">Loading</text>
+    <rect x="152" y="73" width="76" height="18" rx="3" fill="#EFF6FF" stroke="#93C5FD"/>
+    <text x="190" y="86" text-anchor="middle" fill="#005A9E" font-family="Segoe UI" font-size="10.5" font-weight="700">PT &amp; Rebar</text>
+    <text x="242" y="86" fill="#64748B" font-family="Segoe UI" font-size="10.5">Analyze</text>
+    <text x="296" y="86" fill="#64748B" font-family="Segoe UI" font-size="10.5">View</text>
+    <text x="336" y="86" fill="#64748B" font-family="Segoe UI" font-size="10.5">Print</text>
+    <text x="376" y="86" fill="#64748B" font-family="Segoe UI" font-size="10.5">Markup</text>
+    <text x="430" y="86" fill="#64748B" font-family="Segoe UI" font-size="10.5">Settings</text>
+
+    <!-- Ribbon Buttons Mock -->
+    <rect x="40" y="96" width="66" height="25" rx="4" fill="#EFF6FF" stroke="#3898EC"/>
+    <text x="73" y="112" text-anchor="middle" fill="#005A9E" font-family="Segoe UI" font-size="9.5" font-weight="700">Draw PT (DT)</text>
+    <rect x="114" y="96" width="68" height="25" rx="4" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="148" y="112" text-anchor="middle" fill="#334155" font-family="Segoe UI" font-size="9.5">Profile Poly</text>
+    <rect x="190" y="96" width="74" height="25" rx="4" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="227" y="112" text-anchor="middle" fill="#334155" font-family="Segoe UI" font-size="9.5">Tendon Health</text>
+    <rect x="272" y="96" width="96" height="25" rx="4" fill="#FEF3C7" stroke="#F59E0B"/>
+    <text x="320" y="112" text-anchor="middle" fill="#B45309" font-family="Segoe UI" font-size="9.5" font-weight="700">Component Rebar</text>
+
+    <!-- Left Pane: Markup Sheets / Properties -->
+    <rect x="24" y="128" width="166" height="392" fill="#F8FAFC"/>
+    <line x1="190" y1="128" x2="190" y2="520" stroke="#CBD5E1"/>
+    <text x="36" y="148" fill="#0F172A" font-family="Segoe UI" font-size="11" font-weight="700">Markup Sheets</text>
+    <rect x="34" y="158" width="146" height="30" rx="5" fill="#DBEAFE" stroke="#3B82F6"/>
+    <text x="44" y="177" fill="#0F172A" font-family="Segoe UI" font-size="10.5" font-weight="700">Markup 01</text>
+    <rect x="114" y="165" width="32" height="15" rx="3" fill="#FFFFFF"/>
+    <text x="130" y="176" text-anchor="middle" fill="#1D4ED8" font-family="Segoe UI" font-size="8.5" font-weight="700">Top</text>
+    <circle cx="166" cy="168" r="1.4" fill="#475569"/><circle cx="166" cy="173" r="1.4" fill="#475569"/><circle cx="166" cy="178" r="1.4" fill="#475569"/>
+
+    <rect x="34" y="194" width="146" height="30" rx="5" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="44" y="213" fill="#334155" font-family="Segoe UI" font-size="10.5" font-weight="600">Markup 02</text>
+    <rect x="114" y="201" width="38" height="15" rx="3" fill="#EEF2F7"/>
+    <text x="133" y="212" text-anchor="middle" fill="#475569" font-family="Segoe UI" font-size="8.5">Bottom</text>
+    <circle cx="166" cy="204" r="1.4" fill="#475569"/><circle cx="166" cy="209" r="1.4" fill="#475569"/><circle cx="166" cy="214" r="1.4" fill="#475569"/>
+
+    <line x1="34" y1="240" x2="180" y2="240" stroke="#E2E8F0"/>
+    <text x="36" y="258" fill="#0F172A" font-family="Segoe UI" font-size="11" font-weight="700">Properties</text>
+    <rect x="34" y="268" width="146" height="110" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="44" y="288" fill="#64748B" font-family="Segoe UI" font-size="9.5">Strands: 4 (12.7 mm)</text>
+    <text x="44" y="308" fill="#64748B" font-family="Segoe UI" font-size="9.5">High: Top Cover 30 mm</text>
+    <text x="44" y="328" fill="#64748B" font-family="Segoe UI" font-size="9.5">Low: Bot Cover 30 mm</text>
+    <text x="44" y="348" fill="#0284C7" font-family="Segoe UI" font-size="9.5" font-weight="700">Direction: Latitude (X)</text>
+
+    <!-- Floating Monochrome Modify Bar -->
+    <rect x="198" y="140" width="28" height="232" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <g stroke="#111827" stroke-width="1.6" stroke-linecap="round">
+      <path d="M208 152L218 158L212 160L210 166L208 152Z"/>
+      <path d="M212 178V190M206 184H218"/>
+      <rect x="206" y="202" width="8" height="8" rx="1"/><rect x="210" y="206" width="8" height="8" rx="1"/>
+      <line x1="206" y1="228" x2="206" y2="240"/><rect x="209" y="230" width="9" height="4" rx="1"/>
+      <path d="M207 254L217 264M217 254L207 264"/>
+      <rect x="206" y="278" width="5" height="5"/><rect x="213" y="278" width="5" height="5"/><rect x="206" y="285" width="5" height="5"/><rect x="213" y="285" width="5" height="5"/>
+      <path d="M206 312A6 6 0 1 1 217 315"/>
+      <path d="M206 336L218 336M206 336L209 333M218 336L215 333"/>
+      <line x1="206" y1="356" x2="218" y2="356"/>
+    </g>
+
+    <!-- Center 2D Plan Viewport -->
+    <rect x="234" y="136" width="504" height="248" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <!-- Slab Outline -->
+    <rect x="262" y="160" width="448" height="196" rx="3" fill="#F8FAFC" stroke="#475569" stroke-width="1.8"/>
+    <!-- Columns -->
+    <g fill="#334155">
+      <rect x="278" y="176" width="16" height="16"/><rect x="478" y="176" width="16" height="16"/><rect x="678" y="176" width="16" height="16"/>
+      <rect x="278" y="324" width="16" height="16"/><rect x="478" y="324" width="16" height="16"/><rect x="678" y="324" width="16" height="16"/>
+    </g>
+    <!-- PT Tendons Latitude (Orange) -->
+    <g stroke="#EA580C" stroke-width="2">
+      <line x1="270" y1="184" x2="702" y2="184"/>
+      <line x1="270" y1="220" x2="702" y2="220"/>
+      <line x1="270" y1="258" x2="702" y2="258"/>
+      <line x1="270" y1="296" x2="702" y2="296"/>
+      <line x1="270" y1="332" x2="702" y2="332"/>
+    </g>
+    <!-- PT Tendons Longitude (Blue) -->
+    <g stroke="#0284C7" stroke-width="1.8" stroke-dasharray="5 3">
+      <line x1="286" y1="168" x2="286" y2="348"/>
+      <line x1="486" y1="168" x2="486" y2="348"/>
+      <line x1="686" y1="168" x2="686" y2="348"/>
+    </g>
+    <!-- Rebar Component Placed on Plan -->
+    <g>
+      <line x1="440" y1="205" x2="532" y2="205" stroke="#DC2626" stroke-width="2.5"/>
+      <line x1="486" y1="175" x2="486" y2="235" stroke="#0284C7" stroke-width="1.6"/>
+      <circle cx="486" cy="205" r="3.5" fill="#DC2626"/>
+      <rect x="536" y="191" width="106" height="18" rx="3" fill="#FEF2F2" stroke="#FCA5A5"/>
+      <text x="589" y="203" text-anchor="middle" fill="#B91C1C" font-family="Segoe UI" font-size="9" font-weight="700">13-N12-200 T1</text>
+    </g>
+    <!-- Section Cut Line A-A -->
+    <line x1="252" y1="258" x2="718" y2="258" stroke="#0F172A" stroke-width="1.4" stroke-dasharray="8 4"/>
+    <circle cx="252" cy="258" r="10" fill="#005A9E"/><text x="252" y="261.5" text-anchor="middle" fill="#FFF" font-family="Segoe UI" font-size="9" font-weight="700">A</text>
+    <circle cx="718" cy="258" r="10" fill="#005A9E"/><text x="718" y="261.5" text-anchor="middle" fill="#FFF" font-family="Segoe UI" font-size="9" font-weight="700">A</text>
+
+    <!-- Bottom 2D Section View -->
+    <rect x="234" y="392" width="504" height="120" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="246" y="410" fill="#0F172A" font-family="Segoe UI" font-size="10.5" font-weight="700">Section A-A — PT Profile &amp; Inline Elevation Edit</text>
+    <rect x="256" y="432" width="460" height="36" fill="#F1F5F9" stroke="#334155" stroke-width="1.6"/>
+    <!-- Parabolic PT Curve -->
+    <path d="M262 450 Q 370 464, 486 438 Q 600 464, 710 450" stroke="#EA580C" stroke-width="2.4" fill="none"/>
+    <circle cx="486" cy="438" r="4" fill="#0284C7"/>
+    <rect x="458" y="414" width="56" height="16" rx="3" fill="#005A9E"/>
+    <text x="486" y="425" text-anchor="middle" fill="#FFF" font-family="Segoe UI" font-size="9" font-weight="700">180 mm</text>
+
+    <!-- Right Collapsible Panel: Component Rebar Library -->
+    <rect x="746" y="128" width="190" height="392" fill="#FFFFFF"/>
+    <line x1="746" y1="128" x2="746" y2="520" stroke="#CBD5E1"/>
+    <rect x="746" y="128" width="190" height="58" fill="#F8FAFC"/>
+    <line x1="746" y1="186" x2="936" y2="186" stroke="#E2E8F0"/>
+    <text x="758" y="148" fill="#0F172A" font-family="Segoe UI" font-size="11" font-weight="700">Component Rebar</text>
+    <rect x="758" y="156" width="114" height="22" rx="4" fill="#005A9E"/>
+    <text x="815" y="170.5" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI" font-size="9.5" font-weight="700">+ Create Component</text>
+    <rect x="878" y="156" width="46" height="22" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="901" y="170.5" text-anchor="middle" fill="#0F172A" font-family="Segoe UI" font-size="9.5" font-weight="700">JSON</text>
+
+    <!-- Component Cards -->
+    <rect x="756" y="196" width="170" height="56" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="766" y="213" fill="#0F172A" font-family="Segoe UI" font-size="10" font-weight="700">Straight Bar T1</text>
+    <text x="766" y="227" fill="#64748B" font-family="Segoe UI" font-size="8.5">N12@200 | L=3200 x 2400</text>
+    <rect x="884" y="210" width="34" height="19" rx="4" fill="#FFFFFF" stroke="#94A3B8"/>
+    <text x="901" y="223" text-anchor="middle" fill="#0F172A" font-family="Segoe UI" font-size="9" font-weight="700">Draw</text>
+
+    <rect x="756" y="260" width="170" height="56" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="766" y="277" fill="#0F172A" font-family="Segoe UI" font-size="10" font-weight="700">L-Hook Bar T1</text>
+    <text x="766" y="291" fill="#64748B" font-family="Segoe UI" font-size="8.5">N12@200 | Hook 200mm</text>
+    <rect x="884" y="274" width="34" height="19" rx="4" fill="#FFFFFF" stroke="#94A3B8"/>
+    <text x="901" y="287" text-anchor="middle" fill="#0F172A" font-family="Segoe UI" font-size="9" font-weight="700">Draw</text>
+
+    <rect x="756" y="324" width="170" height="56" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="766" y="341" fill="#0F172A" font-family="Segoe UI" font-size="10" font-weight="700">Hairpin Edge Bar</text>
+    <text x="766" y="355" fill="#64748B" font-family="Segoe UI" font-size="8.5">N12@200 | L=1200mm</text>
+    <rect x="884" y="338" width="34" height="19" rx="4" fill="#FFFFFF" stroke="#94A3B8"/>
+    <text x="901" y="351" text-anchor="middle" fill="#0F172A" font-family="Segoe UI" font-size="9" font-weight="700">Draw</text>
+
+    <!-- Drag Arrow from Right Panel to Plan -->
+    <path d="M754 224 C 705 224, 685 205, 648 205" stroke="#005A9E" stroke-width="2" stroke-dasharray="5 3" fill="none"/>
+    <polygon points="644,205 653,200 653,210" fill="#005A9E"/>
+    <rect x="658" y="218" width="76" height="18" rx="9" fill="#005A9E"/>
+    <text x="696" y="230" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI" font-size="8.5" font-weight="700">Drag &amp; Drop</text>
+  </g>
+</svg>

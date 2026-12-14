@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" fill="none">
+  <rect width="900" height="220" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="450" y="28" text-anchor="middle" fill="#0F172A" font-family="Segoe UI, Arial" font-size="14" font-weight="700">Floating Modify Toolbar — Monochrome Icon Reference &amp; Revit Shortcuts</text>
+
+  <!-- Row 1 (8 tools) -->
+  <g font-family="Segoe UI, Arial">
+    <!-- Select -->
+    <rect x="26" y="48" width="98" height="72" rx="8" fill="#EFF6FF" stroke="#3B82F6"/>
+    <path d="M71 62L81 74L75 76L73 82L71 62Z" stroke="#111827" stroke-width="1.8" stroke-linejoin="round"/>
+    <text x="75" y="99" text-anchor="middle" fill="#0F172A" font-size="10.5" font-weight="700">Select</text>
+    <text x="75" y="113" text-anchor="middle" fill="#005A9E" font-size="9.5" font-weight="700">ESC</text>
+
+    <!-- Move -->
+    <rect x="134" y="48" width="98" height="72" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <path d="M183 62V80M174 71H192M183 62L180 65M183 62L186 65M183 80L180 77M183 80L186 77M174 71L177 68M174 71L177 74M192 71L189 68M192 71L189 74" stroke="#111827" stroke-width="1.7" stroke-linecap="round"/>
+    <text x="183" y="99" text-anchor="middle" fill="#0F172A" font-size="10.5" font-weight="700">Move</text>
+    <text x="183" y="113" text-anchor="middle" fill="#005A9E" font-size="9.5" font-weight="700">MV</text>
+
+    <!-- Copy -->
+    <rect x="242" y="48" width="98" height="72" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <rect x="283" y="63" width="11" height="11" rx="2" stroke="#111827" stroke-width="1.7"/>
+    <rect x="289" y="69" width="11" height="11" rx="2" fill="#FFFFFF" stroke="#111827" stroke-width="1.7"/>
+    <text x="291" y="99" text-anchor="middle" fill="#0F172A" font-size="10.5" font-weight="700">Copy</text>
+    <text x="291" y="113" text-anchor="middle" fill="#005A9E" font-size="9.5" font-weight="700">CO</text>
+
+    <!-- Align -->
+    <rect x="350" y="48" width="98" height="72" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <line x1="391" y1="62" x2="391" y2="82" stroke="#111827" stroke-width="2"/>
+    <rect x="395" y="64" width="12" height="5" rx="1" stroke="#111827" stroke-width="1.6"/>
+    <rect x="395" y="73" width="8" height="5" rx="1" stroke="#111827" stroke-width="1.6"/>
+    <text x="399" y="99" text-anchor="middle" fill="#0F172A" font-size="10.5" font-weight="700">Align</text>
+    <text x="399" y="113" text-anchor="middle" fill="#005A9E" font-size="9.5" font-weight="700">AL</text>
+
+    <!-- Trim -->
+    <rect x="458" y="48" width="98" height="72" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <circle cx="501" cy="66" r="3" stroke="#111827" stroke-width="1.7"/>
+    <circle cx="501" cy="78" r="3" stroke="#111827" stroke-width="1.7"/>
+    <path d="M503.5 68L515 79M503.5 76L515 65" stroke="#111827" stroke-width="1.7" stroke-linecap="round"/>
+    <text x="507" y="99" text-anchor="middle" fill="#0F172A" font-size="10.5" font-weight="700">Trim / Ext</text>
+    <text x="507" y="113" text-anchor="middle" fill="#005A9E" font-size="9.5" font-weight="700">TR</text>
+
+    <!-- Array -->
+    <rect x="566" y="48" width="98" height="72" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <rect x="607" y="63" width="7" height="7" rx="1" stroke="#111827" stroke-width="1.7"/>
+    <rect x="617" y="63" width="7" height="7" rx="1" stroke="#111827" stroke-width="1.7"/>
+    <rect x="607" y="73" width="7" height="7" rx="1" stroke="#111827" stroke-width="1.7"/>
+    <rect x="617" y="73" width="7" height="7" rx="1" stroke="#111827" stroke-width="1.7"/>
+    <text x="615" y="99" text-anchor="middle" fill="#0F172A" font-size="10.5" font-weight="700">Array</text>
+    <text x="615" y="113" text-anchor="middle" fill="#005A9E" font-size="9.5" font-weight="700">AR</text>
+
+    <!-- Distribute -->
+    <rect x="674" y="48" width="98" height="72" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <line x1="714" y1="63" x2="714" y2="81" stroke="#111827" stroke-width="1.8"/>
+    <rect x="720" y="66" width="6" height="12" rx="1" stroke="#111827" stroke-width="1.6"/>
+    <line x1="732" y1="63" x2="732" y2="81" stroke="#111827" stroke-width="1.8"/>
+    <text x="723" y="99" text-anchor="middle" fill="#0F172A" font-size="10.5" font-weight="700">Distribute</text>
+    <text x="723" y="113" text-anchor="middle" fill="#005A9E" font-size="9.5" font-weight="700">EQ</text>
+
+    <!-- Rotate -->
+    <rect x="782" y="48" width="92" height="72" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <path d="M835 71A8 8 0 1 1 832 65M835 62V67H830" stroke="#111827" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="828" y="99" text-anchor="middle" fill="#0F172A" font-size="10.5" font-weight="700">Rotate</text>
+    <text x="828" y="113" text-anchor="middle" fill="#005A9E" font-size="9.5" font-weight="700">RO</text>
+
+    <!-- Row 2 (8 tools) -->
+    <!-- Mirror -->
+    <rect x="26" y="132" width="98" height="72" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <line x1="75" y1="146" x2="75" y2="166" stroke="#111827" stroke-width="1.5" stroke-dasharray="2 2"/>
+    <polygon points="71,150 64,162 71,162" stroke="#111827" stroke-width="1.6"/>
+    <polygon points="79,150 86,162 79,162" stroke="#111827" stroke-width="1.6"/>
+    <text x="75" y="183" text-anchor="middle" fill="#0F172A" font-size="10.5" font-weight="700">Mirror</text>
+    <text x="75" y="197" text-anchor="middle" fill="#005A9E" font-size="9.5" font-weight="700">MM</text>
+
+    <!-- Insert Node -->
+    <rect x="134" y="132" width="98" height="72" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <circle cx="183" cy="156" r="8" stroke="#111827" stroke-width="1.7"/>
+    <path d="M183 152V160M179 156H187" stroke="#111827" stroke-width="1.7" stroke-linecap="round"/>
+    <text x="183" y="183" text-anchor="middle" fill="#0F172A" font-size="10.5" font-weight="700">Insert Node</text>
+    <text x="183" y="197" text-anchor="middle" fill="#005A9E" font-size="9.5" font-weight="700">IN</text>
+
+    <!-- Create Similar -->
+    <rect x="242" y="132" width="98" height="72" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <rect x="283" y="148" width="11" height="11" rx="2" stroke="#111827" stroke-width="1.7"/>
+    <path d="M296 156V164M292 160H300" stroke="#111827" stroke-width="1.7" stroke-linecap="round"/>
+    <text x="291" y="183" text-anchor="middle" fill="#0F172A" font-size="10.5" font-weight="700">Similar</text>
+    <text x="291" y="197" text-anchor="middle" fill="#005A9E" font-size="9.5" font-weight="700">CS</text>
+
+    <!-- Match Props -->
+    <rect x="350" y="132" width="98" height="72" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <path d="M393 163L398 158L405 151L402 148L395 155L390 160L393 163Z" stroke="#111827" stroke-width="1.7" stroke-linejoin="round"/>
+    <text x="399" y="183" text-anchor="middle" fill="#0F172A" font-size="10.5" font-weight="700">Match Prop</text>
+    <text x="399" y="197" text-anchor="middle" fill="#005A9E" font-size="9.5" font-weight="700">MA</text>
+
+    <!-- Profile Polyline -->
+    <rect x="458" y="132" width="98" height="72" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <path d="M498 163C498 152 507 148 516 148" stroke="#111827" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="498" cy="163" r="2.2" fill="#111827"/><circle cx="516" cy="148" r="2.2" fill="#111827"/>
+    <text x="507" y="183" text-anchor="middle" fill="#0F172A" font-size="10.5" font-weight="700">Profile Poly</text>
+    <text x="507" y="197" text-anchor="middle" fill="#005A9E" font-size="9.5" font-weight="700">PP</text>
+
+    <!-- Construction Line -->
+    <rect x="566" y="132" width="98" height="72" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <line x1="605" y1="156" x2="625" y2="156" stroke="#111827" stroke-width="2" stroke-linecap="round"/>
+    <text x="615" y="183" text-anchor="middle" fill="#0F172A" font-size="10.5" font-weight="700">Ref Plane</text>
+    <text x="615" y="197" text-anchor="middle" fill="#005A9E" font-size="9.5" font-weight="700">RP</text>
+
+    <!-- Dimension -->
+    <rect x="674" y="132" width="98" height="72" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <path d="M713 156H733M713 156L717 152M713 156L717 160M733 156L729 152M733 156L729 160" stroke="#111827" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="723" y="183" text-anchor="middle" fill="#0F172A" font-size="10.5" font-weight="700">Dimension</text>
+    <text x="723" y="197" text-anchor="middle" fill="#005A9E" font-size="9.5" font-weight="700">DI</text>
+
+    <!-- Measure -->
+    <rect x="782" y="132" width="92" height="72" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <rect x="818" y="151" width="20" height="10" rx="2" transform="rotate(-35 828 156)" stroke="#111827" stroke-width="1.7"/>
+    <text x="828" y="183" text-anchor="middle" fill="#0F172A" font-size="10.5" font-weight="700">Measure</text>
+    <text x="828" y="197" text-anchor="middle" fill="#005A9E" font-size="9.5" font-weight="700">ME</text>
+  </g>
+</svg>

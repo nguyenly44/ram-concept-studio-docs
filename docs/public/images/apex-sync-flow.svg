@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" fill="none">
+  <rect width="900" height="320" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="450" y="32" text-anchor="middle" fill="#0F172A" font-family="Segoe UI, Arial" font-size="15" font-weight="700">Project Architecture: Paired .cpt + .apex &amp; RAM Sync Pipeline</text>
+
+  <!-- Left: Folder on Disk -->
+  <rect x="28" y="58" width="236" height="232" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="28" y="58" width="236" height="32" rx="10" fill="#EFF6FF"/>
+  <text x="146" y="79" text-anchor="middle" fill="#005A9E" font-family="Segoe UI" font-size="11.5" font-weight="700">Project Folder (Same Directory)</text>
+
+  <rect x="46" y="106" width="200" height="68" rx="8" fill="#F8FAFC" stroke="#94A3B8"/>
+  <text x="60" y="128" fill="#0F172A" font-family="Segoe UI" font-size="12" font-weight="700">Floor_L10.cpt</text>
+  <text x="60" y="146" fill="#475569" font-family="Segoe UI" font-size="10">Native RAM Concept 2025</text>
+  <text x="60" y="162" fill="#64748B" font-family="Segoe UI" font-size="9.5">Slabs, Columns, PT Tendons, Loads</text>
+
+  <rect x="46" y="190" width="200" height="84" rx="8" fill="#EFF6FF" stroke="#3898EC" stroke-width="1.5"/>
+  <text x="60" y="212" fill="#005A9E" font-family="Segoe UI" font-size="12" font-weight="700">Floor_L10.apex</text>
+  <text x="60" y="230" fill="#1E293B" font-family="Segoe UI" font-size="10">Studio Sidecar (UTF-8 JSON)</text>
+  <text x="60" y="246" fill="#475569" font-family="Segoe UI" font-size="9.5">Markups • Component Rebar • Dims</text>
+  <text x="60" y="261" fill="#475569" font-family="Segoe UI" font-size="9.5">Sections • Slab Colours • Pending Sync</text>
+
+  <!-- Arrows -->
+  <path d="M268 140H334" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+  <path d="M268 232H334" stroke="#0284C7" stroke-width="2"/>
+  <polygon points="338,140 328,135 328,145" fill="#334155"/>
+  <polygon points="338,232 328,227 328,237" fill="#0284C7"/>
+  <text x="301" y="131" text-anchor="middle" fill="#475569" font-family="Segoe UI" font-size="9.5" font-weight="600">Working Copy</text>
+  <text x="301" y="223" text-anchor="middle" fill="#0284C7" font-family="Segoe UI" font-size="9.5" font-weight="600">Auto-Load / Create</text>
+
+  <!-- Center: Studio Engine -->
+  <rect x="342" y="58" width="246" height="232" rx="10" fill="#FFFFFF" stroke="#005A9E" stroke-width="1.8"/>
+  <rect x="342" y="58" width="246" height="32" rx="10" fill="#005A9E"/>
+  <text x="465" y="79" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI" font-size="11.5" font-weight="700">RAM Concept Hybrid Studio</text>
+
+  <rect x="358" y="106" width="214" height="52" rx="7" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="465" y="126" text-anchor="middle" fill="#0F172A" font-family="Segoe UI" font-size="11" font-weight="700">Instant UI Patch + Undo/Redo</text>
+  <text x="465" y="144" text-anchor="middle" fill="#64748B" font-family="Segoe UI" font-size="9.5">Zero-lag editing on 2D Plan &amp; Section</text>
+
+  <rect x="358" y="172" width="214" height="102" rx="7" fill="#FEFCE8" stroke="#F59E0B"/>
+  <text x="465" y="192" text-anchor="middle" fill="#B45309" font-family="Segoe UI" font-size="11" font-weight="700">Title-Bar Sync Controls</text>
+  <rect x="374" y="204" width="84" height="26" rx="5" fill="#DBEAFE" stroke="#3B82F6"/>
+  <text x="416" y="221" text-anchor="middle" fill="#005A9E" font-family="Segoe UI" font-size="10" font-weight="700">⚡ Auto ON</text>
+  <rect x="468" y="204" width="88" height="26" rx="5" fill="#FFFFFF" stroke="#94A3B8"/>
+  <text x="512" y="221" text-anchor="middle" fill="#0F172A" font-family="Segoe UI" font-size="10" font-weight="700">↻ Sync (N)</text>
+  <text x="465" y="249" text-anchor="middle" fill="#78350F" font-family="Segoe UI" font-size="9">Auto ON: background write immediately</text>
+  <text x="465" y="263" text-anchor="middle" fill="#78350F" font-family="Segoe UI" font-size="9">Auto OFF: queue edits &amp; track in .apex</text>
+
+  <!-- Right: RAM Engine & Revit -->
+  <path d="M592 132H652" stroke="#10B981" stroke-width="2"/>
+  <polygon points="656,132 646,127 646,137" fill="#10B981"/>
+  <path d="M592 232H652" stroke="#6366F1" stroke-width="2"/>
+  <polygon points="656,232 646,227 646,237" fill="#6366F1"/>
+
+  <rect x="660" y="76" width="212" height="102" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <text x="766" y="102" text-anchor="middle" fill="#047857" font-family="Segoe UI" font-size="12" font-weight="700">RAM Concept 2025</text>
+  <text x="766" y="122" text-anchor="middle" fill="#065F46" font-family="Segoe UI" font-size="10">Headless Worker / Live GUI</text>
+  <text x="766" y="142" text-anchor="middle" fill="#047857" font-family="Segoe UI" font-size="9.5">SafeUnitSignScope + Batch Write</text>
+  <text x="766" y="160" text-anchor="middle" fill="#047857" font-family="Segoe UI" font-size="9.5">Original .cpt saved only on Save</text>
+
+  <rect x="660" y="192" width="212" height="98" rx="10" fill="#EEF2FF" stroke="#6366F1" stroke-width="1.5"/>
+  <text x="766" y="218" text-anchor="middle" fill="#4338CA" font-family="Segoe UI" font-size="12" font-weight="700">Autodesk Revit Export</text>
+  <text x="766" y="238" text-anchor="middle" fill="#3730A3" font-family="Segoe UI" font-size="10">.revit-rebar.json (units: mm)</text>
+  <text x="766" y="258" text-anchor="middle" fill="#4338CA" font-family="Segoe UI" font-size="9.5">Exact Bar Polylines, Hooks,</text>
+  <text x="766" y="274" text-anchor="middle" fill="#4338CA" font-family="Segoe UI" font-size="9.5">Distribution Range, Dim &amp; Tag</text>
+</svg>

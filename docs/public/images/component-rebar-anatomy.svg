@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" fill="none">
+  <rect width="900" height="340" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="450" y="30" text-anchor="middle" fill="#0F172A" font-family="Segoe UI, Arial" font-size="14.5" font-weight="700">Component Rebar Anatomy &amp; Revit JSON Geometry Mapping (units: mm)</text>
+
+  <!-- Ghost distribution zone -->
+  <rect x="190" y="92" width="440" height="168" fill="#EFF6FF" fill-opacity="0.45" stroke="#BFDBFE" stroke-dasharray="5 4"/>
+
+  <!-- Distribution Line (Vertical Blue) -->
+  <line x1="410" y1="92" x2="410" y2="260" stroke="#0284C7" stroke-width="2.4"/>
+  <line x1="398" y1="92" x2="422" y2="92" stroke="#0284C7" stroke-width="2.4"/>
+  <line x1="398" y1="260" x2="422" y2="260" stroke="#0284C7" stroke-width="2.4"/>
+  <text x="424" y="252" fill="#0369A1" font-family="Segoe UI" font-size="10.5" font-weight="700">distributionLineMm (W = 2400 mm)</text>
+
+  <!-- Representative Bar with L/U Hooks (Red) -->
+  <path d="M 190 212 L 190 176 L 630 176 L 630 212" stroke="#DC2626" stroke-width="3.4" stroke-linejoin="round" fill="none"/>
+  <circle cx="410" cy="176" r="5.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+
+  <!-- Dimension Line Above -->
+  <line x1="190" y1="64" x2="630" y2="64" stroke="#0F172A" stroke-width="1.4"/>
+  <line x1="190" y1="56" x2="190" y2="170" stroke="#94A3B8" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="630" y1="56" x2="630" y2="170" stroke="#94A3B8" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="330" y="52" width="160" height="22" rx="4" fill="#0F172A"/>
+  <text x="410" y="67" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI" font-size="10" font-weight="700">barLengthMm = 3200 mm</text>
+
+  <!-- Hook Callouts -->
+  <rect x="42" y="182" width="128" height="36" rx="6" fill="#FEF2F2" stroke="#FCA5A5"/>
+  <text x="106" y="198" text-anchor="middle" fill="#B91C1C" font-family="Segoe UI" font-size="10" font-weight="700">hookStartMm</text>
+  <text x="106" y="212" text-anchor="middle" fill="#7F1D1D" font-family="Segoe UI" font-size="9">200 mm (90°)</text>
+  <line x1="170" y1="198" x2="188" y2="198" stroke="#DC2626" stroke-width="1.5"/>
+
+  <!-- Bar Line Ratio Callout -->
+  <rect x="42" y="114" width="128" height="44" rx="6" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text x="106" y="132" text-anchor="middle" fill="#005A9E" font-family="Segoe UI" font-size="10" font-weight="700">barLineRatio = 0.5</text>
+  <text x="106" y="148" text-anchor="middle" fill="#1E40AF" font-family="Segoe UI" font-size="9">0.0 (Top) .. 1.0 (Bot)</text>
+
+  <!-- Dim Offset Callout -->
+  <rect x="664" y="64" width="204" height="42" rx="6" fill="#F8FAFC" stroke="#94A3B8"/>
+  <text x="766" y="82" text-anchor="middle" fill="#0F172A" font-family="Segoe UI" font-size="10" font-weight="700">dimension.offsetMm = 350</text>
+  <text x="766" y="97" text-anchor="middle" fill="#475569" font-family="Segoe UI" font-size="9">placement: Above | Below | Left | Right</text>
+
+  <!-- Tag Callout -->
+  <line x1="415" y1="172" x2="664" y2="148" stroke="#0F172A" stroke-width="1.4"/>
+  <rect x="664" y="132" width="204" height="46" rx="6" fill="#FEF3C7" stroke="#F59E0B"/>
+  <text x="766" y="151" text-anchor="middle" fill="#92400E" font-family="Segoe UI" font-size="10.5" font-weight="700">13-N12-200 T1 (L=3600)</text>
+  <text x="766" y="168" text-anchor="middle" fill="#B45309" font-family="Segoe UI" font-size="9">tag.textPositionMm + anchorMm</text>
+
+  <!-- Bottom JSON Mapping Strip -->
+  <rect x="42" y="280" width="826" height="42" rx="8" fill="#0F172A"/>
+  <text x="455" y="305" text-anchor="middle" fill="#38BDF8" font-family="Consolas, monospace" font-size="11">barLinePointsMm[]  •  distributionLineMm[]  •  dimension{startMm, endMm, dimLineMidMm}  •  tag{text, textPositionMm}</text>
+</svg>
