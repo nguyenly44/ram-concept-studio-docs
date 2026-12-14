@@ -31,7 +31,7 @@ export function Mindmap({
 
 export function Kbd({ children }: { children: ReactNode }) {
   return (
-    <kbd className="inline-flex items-center justify-center rounded-md border border-fd-border border-b-2 bg-fd-muted px-1.5 py-0.5 font-mono text-xs font-bold text-fd-foreground">
+    <kbd className="inline-flex items-center justify-center align-middle -translate-y-[0.08em] rounded-md border border-fd-border border-b-2 bg-fd-muted px-1.5 py-0.5 font-mono text-[0.76em] leading-none font-bold text-fd-foreground">
       {children}
     </kbd>
   );
