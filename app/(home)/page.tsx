@@ -80,16 +80,14 @@ export default function HomePage() {
         </div>
       </header>
 
-      {/* Main Notebook Mindmap Figure */}
-      <figure className="mx-auto mt-4 max-w-[960px]">
-        <div className="fh-paper-card p-4 sm:p-6">
-          <img
-            src={`${basePath}/images/en/mindmap-overview.svg`}
-            alt="Rpex Studio Overview Mindmap"
-            className="mx-auto w-full rounded-lg"
-          />
-        </div>
-        <figcaption className="font-editorial mt-3 text-center text-[15px] text-[var(--fh-muted)]">
+      {/* Main Notebook Mindmap Figure — drawn directly on the graph paper */}
+      <figure className="mx-auto mt-2 max-w-[960px]">
+        <img
+          src={`${basePath}/images/en/mindmap-overview.svg`}
+          alt="Rpex Studio Overview Mindmap"
+          className="mx-auto w-full"
+        />
+        <figcaption className="font-editorial mt-2 text-center text-[15px] text-[var(--fh-muted)]">
           Figure 1 — The 4 core modules of Rpex Studio connected around your RAM Concept model.
         </figcaption>
       </figure>

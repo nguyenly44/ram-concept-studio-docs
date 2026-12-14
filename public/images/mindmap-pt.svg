@@ -1,40 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 350" fill="none">
-  <rect width="900" height="350" rx="16" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <defs>
+    <filter id="sk" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="17" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
 
-  <!-- Branches -->
-  <path d="M368 158 C 300 158, 290 78, 232 78" stroke="#EA580C" stroke-width="3" stroke-linecap="round"/>
-  <path d="M368 192 C 300 192, 290 272, 232 272" stroke="#0284C7" stroke-width="3" stroke-linecap="round"/>
-  <path d="M532 158 C 600 158, 610 78, 668 78" stroke="#7C3AED" stroke-width="3" stroke-linecap="round"/>
-  <path d="M532 192 C 600 192, 610 272, 668 272" stroke="#059669" stroke-width="3" stroke-linecap="round"/>
+  <g filter="url(#sk)" stroke-linecap="round" fill="none">
+    <path d="M366 158 C 298 158, 290 78, 240 78" stroke="#e5383f" stroke-width="3"/>
+    <path d="M366 192 C 298 192, 290 272, 240 272" stroke="#0284c7" stroke-width="3"/>
+    <path d="M534 158 C 602 158, 610 78, 660 78" stroke="#7c3aed" stroke-width="3"/>
+    <path d="M534 192 C 602 192, 610 272, 660 272" stroke="#059669" stroke-width="3"/>
+  </g>
 
-  <!-- Center -->
-  <rect x="366" y="130" width="168" height="90" rx="18" fill="#EA580C"/>
-  <text x="450" y="168" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI" font-size="16" font-weight="800">Cáp PT</text>
-  <text x="450" y="191" text-anchor="middle" fill="#FFEDD5" font-family="Segoe UI" font-size="11.5">Vẽ &amp; Chỉnh sửa nhanh</text>
+  <!-- Center Sketch Hub -->
+  <g transform="rotate(-1.2 450 175)">
+    <rect x="366" y="130" width="168" height="90" rx="14" fill="#ffffff" stroke="#e5383f" stroke-width="3" filter="url(#sk)"/>
+    <path d="M388 164 L512 162" stroke="#fecdd3" stroke-width="15" stroke-linecap="round" opacity="0.85" filter="url(#sk)"/>
+    <text x="450" y="170" text-anchor="middle" fill="#25282e" font-family="'Segoe Print', Georgia, serif" font-size="19" font-weight="700">Cáp PT</text>
+    <text x="450" y="196" text-anchor="middle" fill="#636872" font-family="Georgia, serif" font-size="12" font-style="italic">Vẽ &amp; Sửa nhanh</text>
+  </g>
 
-  <!-- 1. Draw New -->
-  <rect x="34" y="34" width="206" height="90" rx="14" fill="#FFFFFF" stroke="#EA580C" stroke-width="1.8"/>
-  <rect x="48" y="46" width="42" height="22" rx="6" fill="#FFEDD5"/>
-  <text x="69" y="61" text-anchor="middle" fill="#C2410C" font-family="Consolas, monospace" font-size="12" font-weight="700">DT</text>
-  <text x="100" y="61" fill="#0F172A" font-family="Segoe UI" font-size="12.5" font-weight="700">Vẽ mới sợi PT</text>
-  <text x="48" y="84" fill="#475569" font-family="Segoe UI" font-size="10.5">• Click liên tiếp nhiều nhịp</text>
-  <text x="48" y="102" fill="#475569" font-family="Segoe UI" font-size="10.5">• Tự luân phiên Cao / Thấp</text>
+  <!-- 4 Sketch Cards -->
+  <g filter="url(#sk)">
+    <rect x="28" y="34" width="212" height="90" rx="12" fill="#ffffff" stroke="#e5383f" stroke-width="2.2"/>
+    <rect x="28" y="226" width="212" height="90" rx="12" fill="#ffffff" stroke="#0284c7" stroke-width="2.2"/>
+    <rect x="660" y="34" width="212" height="90" rx="12" fill="#ffffff" stroke="#7c3aed" stroke-width="2.2"/>
+    <rect x="660" y="226" width="212" height="90" rx="12" fill="#ffffff" stroke="#059669" stroke-width="2.2"/>
+  </g>
 
-  <!-- 2. Move / Copy -->
-  <rect x="34" y="226" width="206" height="90" rx="14" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.8"/>
-  <text x="48" y="253" fill="#0369A1" font-family="Segoe UI" font-size="12.5" font-weight="700">Di chuyển &amp; Nhân bản</text>
-  <text x="48" y="276" fill="#475569" font-family="Segoe UI" font-size="10.5">• MV: Di chuyển • CO: Copy</text>
-  <text x="48" y="294" fill="#475569" font-family="Segoe UI" font-size="10.5">• AR: Rải mảng • EQ: Căn đều</text>
+  <text x="46" y="62" fill="#be123c" font-family="'Segoe Print', Georgia, serif" font-size="14.5" font-weight="700">DT — Vẽ cáp PT mới</text>
+  <text x="46" y="86" fill="#25282e" font-family="Georgia, serif" font-size="12">• Click liên tiếp nhiều nhịp</text>
+  <text x="46" y="105" fill="#25282e" font-family="Georgia, serif" font-size="12">• Tự luân phiên Cao / Thấp</text>
 
-  <!-- 3. Align / Trim -->
-  <rect x="660" y="34" width="206" height="90" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.8"/>
-  <text x="674" y="61" fill="#6D28D9" font-family="Segoe UI" font-size="12.5" font-weight="700">Chỉnh hình học nhanh</text>
-  <text x="674" y="84" fill="#475569" font-family="Segoe UI" font-size="10.5">• AL: Gióng hàng • TR: Cắt/Kéo</text>
-  <text x="674" y="102" fill="#475569" font-family="Segoe UI" font-size="10.5">• RO: Xoay • MM: Đối xứng</text>
+  <text x="46" y="254" fill="#0369a1" font-family="'Segoe Print', Georgia, serif" font-size="14.5" font-weight="700">Di chuyển &amp; Copy</text>
+  <text x="46" y="278" fill="#25282e" font-family="Georgia, serif" font-size="12">• MV: Di chuyển • CO: Copy</text>
+  <text x="46" y="297" fill="#25282e" font-family="Georgia, serif" font-size="12">• AR: Rải mảng • EQ: Căn đều</text>
 
-  <!-- 4. Profile & Section -->
-  <rect x="660" y="226" width="206" height="90" rx="14" fill="#FFFFFF" stroke="#059669" stroke-width="1.8"/>
-  <text x="674" y="253" fill="#047857" font-family="Segoe UI" font-size="12.5" font-weight="700">Cao độ &amp; Mặt cắt</text>
-  <text x="674" y="276" fill="#475569" font-family="Segoe UI" font-size="10.5">• PP: Gán cao độ hàng loạt</text>
-  <text x="674" y="294" fill="#475569" font-family="Segoe UI" font-size="10.5">• IN: Chèn nút • SC: Cắt dọc cáp</text>
+  <text x="678" y="62" fill="#6d28d9" font-family="'Segoe Print', Georgia, serif" font-size="14.5" font-weight="700">Chỉnh hình học</text>
+  <text x="678" y="86" fill="#25282e" font-family="Georgia, serif" font-size="12">• AL: Gióng hàng • TR: Cắt/Kéo</text>
+  <text x="678" y="105" fill="#25282e" font-family="Georgia, serif" font-size="12">• RO: Xoay • MM: Đối xứng</text>
+
+  <text x="678" y="254" fill="#047857" font-family="'Segoe Print', Georgia, serif" font-size="14.5" font-weight="700">Cao độ &amp; Mặt cắt</text>
+  <text x="678" y="278" fill="#25282e" font-family="Georgia, serif" font-size="12">• PP: Gán cao độ hàng loạt</text>
+  <text x="678" y="297" fill="#25282e" font-family="Georgia, serif" font-size="12">• IN: Chèn nút • SC: Mặt cắt</text>
 </svg>

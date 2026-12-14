@@ -1,39 +1,51 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" fill="none">
-  <rect width="900" height="320" rx="16" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <defs>
+    <filter id="sk" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="23" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
 
-  <!-- Step Flow Mindmap -->
-  <rect x="30" y="106" width="180" height="108" rx="14" fill="#7C3AED"/>
-  <text x="120" y="148" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI" font-size="15" font-weight="800">Component</text>
-  <text x="120" y="169" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI" font-size="15" font-weight="800">Rebar</text>
-  <text x="120" y="193" text-anchor="middle" fill="#EDE9FE" font-family="Segoe UI" font-size="10.5">1 button opens right panel</text>
+  <g filter="url(#sk)" stroke-linecap="round" fill="none">
+    <path d="M210 132 C 266 132, 272 64, 326 64" stroke="#0284c7" stroke-width="2.8"/>
+    <path d="M210 160 H326" stroke="#e5383f" stroke-width="2.8"/>
+    <path d="M210 188 C 266 188, 272 256, 326 256" stroke="#059669" stroke-width="2.8"/>
 
-  <!-- Branches -->
-  <path d="M210 132 C 266 132, 272 64, 326 64" stroke="#0284C7" stroke-width="2.8" stroke-linecap="round"/>
-  <path d="M210 160 H326" stroke="#EA580C" stroke-width="2.8" stroke-linecap="round"/>
-  <path d="M210 188 C 266 188, 272 256, 326 256" stroke="#059669" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M562 64 C 616 64, 622 145, 672 145" stroke="#636872" stroke-width="2" stroke-dasharray="5 4"/>
+    <path d="M562 160 H672" stroke="#636872" stroke-width="2" stroke-dasharray="5 4"/>
+    <path d="M562 256 C 616 256, 622 175, 672 175" stroke="#636872" stroke-width="2" stroke-dasharray="5 4"/>
+  </g>
 
-  <!-- Branch 1: Use -->
-  <rect x="328" y="34" width="234" height="60" rx="12" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.8"/>
-  <text x="445" y="59" text-anchor="middle" fill="#0369A1" font-family="Segoe UI" font-size="12.5" font-weight="700">1. Place on Plan</text>
-  <text x="445" y="79" text-anchor="middle" fill="#475569" font-family="Segoe UI" font-size="11">Drag &amp; drop or click Draw</text>
+  <!-- Left Hub -->
+  <g transform="rotate(-1.2 120 160)">
+    <rect x="28" y="106" width="182" height="108" rx="14" fill="#ffffff" stroke="#7c3aed" stroke-width="3" filter="url(#sk)"/>
+    <path d="M46 150 L194 148" stroke="#e9d5ff" stroke-width="16" stroke-linecap="round" opacity="0.85" filter="url(#sk)"/>
+    <text x="119" y="150" text-anchor="middle" fill="#25282e" font-family="'Segoe Print', Georgia, serif" font-size="16" font-weight="700">Component</text>
+    <text x="119" y="172" text-anchor="middle" fill="#25282e" font-family="'Segoe Print', Georgia, serif" font-size="16" font-weight="700">Rebar</text>
+    <text x="119" y="196" text-anchor="middle" fill="#636872" font-family="Georgia, serif" font-size="11" font-style="italic">Right library panel</text>
+  </g>
 
-  <!-- Branch 2: Create -->
-  <rect x="328" y="130" width="234" height="60" rx="12" fill="#FFFFFF" stroke="#EA580C" stroke-width="1.8"/>
-  <text x="445" y="155" text-anchor="middle" fill="#C2410C" font-family="Segoe UI" font-size="12.5" font-weight="700">2. Create Custom Component</text>
-  <text x="445" y="175" text-anchor="middle" fill="#475569" font-family="Segoe UI" font-size="11">Size • Hooks • Bar Line • Dim</text>
+  <!-- 3 Middle Steps -->
+  <g filter="url(#sk)">
+    <rect x="328" y="34" width="234" height="60" rx="11" fill="#ffffff" stroke="#0284c7" stroke-width="2.2"/>
+    <rect x="328" y="130" width="234" height="60" rx="11" fill="#ffffff" stroke="#e5383f" stroke-width="2.2"/>
+    <rect x="328" y="226" width="234" height="60" rx="11" fill="#ffffff" stroke="#059669" stroke-width="2.2"/>
+  </g>
+  <text x="445" y="59" text-anchor="middle" fill="#0369a1" font-family="'Segoe Print', Georgia, serif" font-size="14" font-weight="700">1. Place on Plan</text>
+  <text x="445" y="79" text-anchor="middle" fill="#25282e" font-family="Georgia, serif" font-size="12">Drag &amp; drop or click Draw</text>
 
-  <!-- Branch 3: Export -->
-  <rect x="328" y="226" width="234" height="60" rx="12" fill="#FFFFFF" stroke="#059669" stroke-width="1.8"/>
-  <text x="445" y="251" text-anchor="middle" fill="#047857" font-family="Segoe UI" font-size="12.5" font-weight="700">3. Export JSON for Revit</text>
-  <text x="445" y="271" text-anchor="middle" fill="#475569" font-family="Segoe UI" font-size="11">Revit reads &amp; redraws directly</text>
+  <text x="445" y="155" text-anchor="middle" fill="#be123c" font-family="'Segoe Print', Georgia, serif" font-size="14" font-weight="700">2. Create Custom</text>
+  <text x="445" y="175" text-anchor="middle" fill="#25282e" font-family="Georgia, serif" font-size="12">Size • Hooks • Bar Line • Dim</text>
 
-  <!-- Right Result Pill -->
-  <path d="M562 64 C 616 64, 622 145, 672 145" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="4 4"/>
-  <path d="M562 160 H672" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="4 4"/>
-  <path d="M562 256 C 616 256, 622 175, 672 175" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="4 4"/>
+  <text x="445" y="251" text-anchor="middle" fill="#047857" font-family="'Segoe Print', Georgia, serif" font-size="14" font-weight="700">3. Export to Revit</text>
+  <text x="445" y="271" text-anchor="middle" fill="#25282e" font-family="Georgia, serif" font-size="12">Revit reads &amp; redraws directly</text>
 
-  <rect x="674" y="106" width="194" height="108" rx="14" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
-  <text x="771" y="144" text-anchor="middle" fill="#047857" font-family="Segoe UI" font-size="13.5" font-weight="800">Auto-Saved</text>
-  <text x="771" y="166" text-anchor="middle" fill="#065F46" font-family="Segoe UI" font-size="11.5">inside .apex file</text>
-  <text x="771" y="190" text-anchor="middle" fill="#047857" font-family="Segoe UI" font-size="10.5">Restored on reopen</text>
+  <!-- Right Result Note -->
+  <g transform="rotate(1 771 160)">
+    <rect x="674" y="106" width="194" height="108" rx="14" fill="#ffffff" stroke="#059669" stroke-width="2.6" filter="url(#sk)"/>
+    <path d="M700 144 L842 142" stroke="#ffe872" stroke-width="14" stroke-linecap="round" opacity="0.85" filter="url(#sk)"/>
+    <text x="771" y="148" text-anchor="middle" fill="#25282e" font-family="'Segoe Print', Georgia, serif" font-size="16" font-weight="700">Auto-Saved</text>
+    <text x="771" y="170" text-anchor="middle" fill="#047857" font-family="Georgia, serif" font-size="12.5">inside .apex file</text>
+    <text x="771" y="192" text-anchor="middle" fill="#636872" font-family="Georgia, serif" font-size="11" font-style="italic">Restored on reopen</text>
+  </g>
 </svg>

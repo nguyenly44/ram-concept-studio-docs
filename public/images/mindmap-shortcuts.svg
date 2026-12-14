@@ -1,56 +1,59 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" fill="none">
-  <rect width="900" height="320" rx="16" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <defs>
+    <filter id="sk" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="31" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.0" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
 
-  <!-- 4 Clean Mindmap Clusters -->
-  <!-- Cluster 1: PT -->
-  <rect x="28" y="30" width="200" height="260" rx="14" fill="#FFFFFF" stroke="#EA580C" stroke-width="1.8"/>
-  <rect x="28" y="30" width="200" height="42" rx="14" fill="#FFEDD5"/>
-  <text x="128" y="56" text-anchor="middle" fill="#C2410C" font-family="Segoe UI" font-size="13" font-weight="800">Cáp PT</text>
-  <g font-family="Segoe UI" font-size="11.5" fill="#1E293B">
-    <text x="46" y="100"><tspan font-weight="800" fill="#EA580C">DT</tspan>  Vẽ cáp mới</text>
-    <text x="46" y="132"><tspan font-weight="800" fill="#EA580C">PP</tspan>  Vẽ cao độ hàng loạt</text>
-    <text x="46" y="164"><tspan font-weight="800" fill="#EA580C">IN</tspan>  Chèn nút cao độ</text>
-    <text x="46" y="196"><tspan font-weight="800" fill="#EA580C">SW</tspan>  Đảo đầu kéo</text>
-    <text x="46" y="228"><tspan font-weight="800" fill="#EA580C">SB</tspan>  Kéo 2 đầu</text>
-    <text x="46" y="260"><tspan font-weight="800" fill="#EA580C">TH</tspan>  Kiểm tra lỗi cáp</text>
+  <!-- 4 Hand-sketched Notebook Sticky Cards -->
+  <g filter="url(#sk)">
+    <rect x="26" y="24" width="200" height="272" rx="12" fill="#ffffff" stroke="#e5383f" stroke-width="2.2"/>
+    <rect x="242" y="24" width="200" height="272" rx="12" fill="#ffffff" stroke="#0284c7" stroke-width="2.2"/>
+    <rect x="458" y="24" width="200" height="272" rx="12" fill="#ffffff" stroke="#059669" stroke-width="2.2"/>
+    <rect x="674" y="24" width="200" height="272" rx="12" fill="#ffffff" stroke="#7c3aed" stroke-width="2.2"/>
   </g>
 
-  <!-- Cluster 2: Modify -->
-  <rect x="244" y="30" width="200" height="260" rx="14" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.8"/>
-  <rect x="244" y="30" width="200" height="42" rx="14" fill="#E0F2FE"/>
-  <text x="344" y="56" text-anchor="middle" fill="#0369A1" font-family="Segoe UI" font-size="13" font-weight="800">Chỉnh sửa (Revit)</text>
-  <g font-family="Segoe UI" font-size="11.5" fill="#1E293B">
-    <text x="262" y="100"><tspan font-weight="800" fill="#0284C7">MV</tspan>  Di chuyển</text>
-    <text x="262" y="132"><tspan font-weight="800" fill="#0284C7">CO</tspan>  Sao chép (1200*3)</text>
-    <text x="262" y="164"><tspan font-weight="800" fill="#0284C7">AL</tspan>  Gióng hàng</text>
-    <text x="262" y="196"><tspan font-weight="800" fill="#0284C7">TR</tspan>  Cắt / Kéo dài</text>
-    <text x="262" y="228"><tspan font-weight="800" fill="#0284C7">AR</tspan>  Rải mảng • <tspan font-weight="800" fill="#0284C7">EQ</tspan> Căn đều</text>
-    <text x="262" y="260"><tspan font-weight="800" fill="#0284C7">RO</tspan>  Xoay • <tspan font-weight="800" fill="#0284C7">MM</tspan> Đối xứng</text>
-  </g>
+  <!-- Highlighter Headers -->
+  <path d="M52 54 L198 53" stroke="#fecdd3" stroke-width="15" stroke-linecap="round" opacity="0.85" filter="url(#sk)"/>
+  <text x="126" y="59" text-anchor="middle" fill="#25282e" font-family="'Segoe Print', Georgia, serif" font-size="15.5" font-weight="700">Cáp PT</text>
 
-  <!-- Cluster 3: View & Annotate -->
-  <rect x="460" y="30" width="200" height="260" rx="14" fill="#FFFFFF" stroke="#059669" stroke-width="1.8"/>
-  <rect x="460" y="30" width="200" height="42" rx="14" fill="#D1FAE5"/>
-  <text x="560" y="56" text-anchor="middle" fill="#047857" font-family="Segoe UI" font-size="13" font-weight="800">Xem &amp; Đo đạc</text>
-  <g font-family="Segoe UI" font-size="11.5" fill="#1E293B">
-    <text x="478" y="100"><tspan font-weight="800" fill="#059669">SC</tspan>  Cắt mặt cắt dọc cáp</text>
-    <text x="478" y="132"><tspan font-weight="800" fill="#059669">DI</tspan>  Đo kích thước</text>
-    <text x="478" y="164"><tspan font-weight="800" fill="#059669">RP</tspan>  Vẽ đường dựng</text>
-    <text x="478" y="196"><tspan font-weight="800" fill="#059669">ME</tspan>  Đo nhanh 2 điểm</text>
-    <text x="478" y="228"><tspan font-weight="800" fill="#059669">ZF</tspan>  Thu vừa màn hình</text>
-    <text x="478" y="260"><tspan font-weight="800" fill="#059669">SN</tspan>  Cài đặt bắt điểm</text>
-  </g>
+  <path d="M268 54 L414 53" stroke="#bae6fd" stroke-width="15" stroke-linecap="round" opacity="0.85" filter="url(#sk)"/>
+  <text x="342" y="59" text-anchor="middle" fill="#25282e" font-family="'Segoe Print', Georgia, serif" font-size="15.5" font-weight="700">Chỉnh sửa (Revit)</text>
 
-  <!-- Cluster 4: Quick Keys -->
-  <rect x="676" y="30" width="196" height="260" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.8"/>
-  <rect x="676" y="30" width="196" height="42" rx="14" fill="#F3E8FF"/>
-  <text x="774" y="56" text-anchor="middle" fill="#6D28D9" font-family="Segoe UI" font-size="13" font-weight="800">Mẹo thao tác</text>
-  <g font-family="Segoe UI" font-size="11.5" fill="#1E293B">
-    <text x="692" y="100"><tspan font-weight="800" fill="#7C3AED">CS</tspan>  Tạo tương tự</text>
-    <text x="692" y="132"><tspan font-weight="800" fill="#7C3AED">MA</tspan>  Chép thuộc tính</text>
-    <text x="692" y="164"><tspan font-weight="800" fill="#7C3AED">Shift</tspan>  Khóa góc 45°</text>
-    <text x="692" y="196"><tspan font-weight="800" fill="#7C3AED">Ctrl</tspan>  Copy liên tục</text>
-    <text x="692" y="228"><tspan font-weight="800" fill="#7C3AED">Số + Enter</tspan>  Nhập mm</text>
-    <text x="692" y="260"><tspan font-weight="800" fill="#7C3AED">Esc</tspan>  Ngắt / Thoát lệnh</text>
+  <path d="M484 54 L630 53" stroke="#bbf7d0" stroke-width="15" stroke-linecap="round" opacity="0.85" filter="url(#sk)"/>
+  <text x="558" y="59" text-anchor="middle" fill="#25282e" font-family="'Segoe Print', Georgia, serif" font-size="15.5" font-weight="700">Xem &amp; Đo đạc</text>
+
+  <path d="M700 54 L846 53" stroke="#e9d5ff" stroke-width="15" stroke-linecap="round" opacity="0.85" filter="url(#sk)"/>
+  <text x="774" y="59" text-anchor="middle" fill="#25282e" font-family="'Segoe Print', Georgia, serif" font-size="15.5" font-weight="700">Mẹo thao tác</text>
+
+  <g font-family="Georgia, serif" font-size="12.5" fill="#25282e">
+    <text x="44" y="100"><tspan font-weight="700" fill="#e5383f">DT</tspan>  Vẽ cáp mới</text>
+    <text x="44" y="132"><tspan font-weight="700" fill="#e5383f">PP</tspan>  Cao độ hàng loạt</text>
+    <text x="44" y="164"><tspan font-weight="700" fill="#e5383f">IN</tspan>  Chèn nút cao độ</text>
+    <text x="44" y="196"><tspan font-weight="700" fill="#e5383f">SW</tspan>  Đảo đầu kéo</text>
+    <text x="44" y="228"><tspan font-weight="700" fill="#e5383f">SB</tspan>  Kéo 2 đầu</text>
+    <text x="44" y="260"><tspan font-weight="700" fill="#e5383f">TH</tspan>  Kiểm tra lỗi cáp</text>
+
+    <text x="260" y="100"><tspan font-weight="700" fill="#0284c7">MV</tspan>  Di chuyển</text>
+    <text x="260" y="132"><tspan font-weight="700" fill="#0284c7">CO</tspan>  Sao chép (1200*3)</text>
+    <text x="260" y="164"><tspan font-weight="700" fill="#0284c7">AL</tspan>  Gióng hàng</text>
+    <text x="260" y="196"><tspan font-weight="700" fill="#0284c7">TR</tspan>  Cắt / Kéo dài</text>
+    <text x="260" y="228"><tspan font-weight="700" fill="#0284c7">AR</tspan>  Mảng • <tspan font-weight="700" fill="#0284c7">EQ</tspan> Căn đều</text>
+    <text x="260" y="260"><tspan font-weight="700" fill="#0284c7">RO</tspan>  Xoay • <tspan font-weight="700" fill="#0284c7">MM</tspan> Đối xứng</text>
+
+    <text x="476" y="100"><tspan font-weight="700" fill="#059669">SC</tspan>  Cắt dọc sợi cáp</text>
+    <text x="476" y="132"><tspan font-weight="700" fill="#059669">DI</tspan>  Đo kích thước</text>
+    <text x="476" y="164"><tspan font-weight="700" fill="#059669">RP</tspan>  Đường dựng</text>
+    <text x="476" y="196"><tspan font-weight="700" fill="#059669">ME</tspan>  Đo khoảng cách</text>
+    <text x="476" y="228"><tspan font-weight="700" fill="#059669">ZF</tspan>  Thu vừa màn hình</text>
+    <text x="476" y="260"><tspan font-weight="700" fill="#059669">SN</tspan>  Cài đặt bắt điểm</text>
+
+    <text x="692" y="100"><tspan font-weight="700" fill="#7c3aed">CS</tspan>  Tạo tương tự</text>
+    <text x="692" y="132"><tspan font-weight="700" fill="#7c3aed">MA</tspan>  Chép thuộc tính</text>
+    <text x="692" y="164"><tspan font-weight="700" fill="#7c3aed">Shift</tspan>  Khóa góc 45°</text>
+    <text x="692" y="196"><tspan font-weight="700" fill="#7c3aed">Ctrl</tspan>  Copy liên tục</text>
+    <text x="692" y="228"><tspan font-weight="700" fill="#7c3aed">Num+↵</tspan>  Nhập số mm</text>
+    <text x="692" y="260"><tspan font-weight="700" fill="#7c3aed">Esc</tspan>  Ngắt / Thoát</text>
   </g>
 </svg>
