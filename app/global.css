@@ -10,3 +10,41 @@ html > body[data-scroll-locked] {
   margin-right: 0px !important;
   --removed-body-scroll-bar-size: 0px !important;
 }
+
+/* Make Sidebar section headings clearly stand out from child items */
+#nd-sidebar p {
+  font-size: 11px !important;
+  font-weight: 800 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.08em !important;
+  color: #005a9e !important;
+  margin-top: 18px !important;
+  margin-bottom: 6px !important;
+  padding-top: 12px !important;
+  border-top: 1px solid var(--color-fd-border);
+}
+
+.dark #nd-sidebar p {
+  color: #38bdf8 !important;
+}
+
+#nd-sidebar p:first-of-type {
+  margin-top: 4px !important;
+  padding-top: 4px !important;
+  border-top: none;
+}
+
+/* Indent child sidebar links slightly for clear visual hierarchy */
+#nd-sidebar a[data-active] {
+  padding-left: 12px !important;
+  font-size: 13.5px;
+}
+
+/* Simplify bottom Prev / Next navigation cards (keep clean title only, hide long descriptions) */
+article .grid.grid-cols-2 a p {
+  display: none !important;
+}
+article .grid.grid-cols-2 a {
+  padding-top: 12px !important;
+  padding-bottom: 12px !important;
+}

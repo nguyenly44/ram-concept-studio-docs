@@ -1,5 +1,5 @@
 import type { BaseLayoutProps } from 'fumadocs-ui/layouts/shared';
-import { appName, basePath, gitConfig } from './shared';
+import { appName, basePath } from './shared';
 
 export function baseOptions(): BaseLayoutProps {
   return {
@@ -22,6 +22,5 @@ export function baseOptions(): BaseLayoutProps {
       { text: 'Phím tắt', url: '/docs/shortcuts' },
       { text: 'English', url: '/en' },
     ],
-    githubUrl: `https://github.com/${gitConfig.user}/${gitConfig.repo}`,
   };
 }
