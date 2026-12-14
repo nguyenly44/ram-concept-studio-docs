@@ -4,13 +4,14 @@ const base = process.env.VITEPRESS_BASE || '/'
 
 export default defineConfig({
   base,
-  title: 'RAM Concept Hybrid Studio',
-  description: 'Hướng dẫn sử dụng RAM Concept Hybrid Studio — Thiết kế sàn PT, Component Rebar & Tự động hóa',
+  title: 'Rpex Studio',
+  description: 'Hướng dẫn sử dụng Rpex Studio — Thiết kế sàn PT, Component Rebar & Tệp .apex',
+  head: [['link', { rel: 'icon', type: 'image/svg+xml', href: `${base}logo.svg` }]],
   lastUpdated: true,
   cleanUrls: true,
   themeConfig: {
     logo: '/logo.svg',
-    siteTitle: 'RAM Concept Studio',
+    siteTitle: 'Rpex Studio',
     search: {
       provider: 'local'
     },

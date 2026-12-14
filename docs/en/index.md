@@ -2,7 +2,7 @@
 layout: home
 
 hero:
-  name: RAM Concept Studio
+  name: Rpex Studio
   text: Visual Quick Guide
   tagline: Clear mindmaps, zero clutter — Revit-style PT tendons, drag-and-drop Component Rebar for Revit, and automatic .apex project files.
   image:

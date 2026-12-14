@@ -2,7 +2,7 @@
 layout: home
 
 hero:
-  name: RAM Concept Studio
+  name: Rpex Studio
   text: Hướng dẫn sử dụng nhanh
   tagline: Nhìn sơ đồ là hiểu ngay — Vẽ cáp PT kiểu Revit, Component Rebar kéo thả sang Revit, tự động lưu bằng file .apex.
   image:
