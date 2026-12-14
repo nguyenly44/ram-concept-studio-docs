@@ -1,4 +1,5 @@
 import type { BaseLayoutProps } from 'fumadocs-ui/layouts/shared';
+import { LangToggle } from '@/components/lang-toggle';
 import { appName, basePath } from './shared';
 
 export function baseOptions(): BaseLayoutProps {
@@ -20,7 +21,11 @@ export function baseOptions(): BaseLayoutProps {
     links: [
       { text: 'Hướng dẫn', url: '/docs' },
       { text: 'Phím tắt', url: '/docs/shortcuts' },
-      { text: 'English', url: '/en' },
+      {
+        type: 'custom',
+        secondary: true,
+        children: <LangToggle />,
+      },
     ],
   };
 }

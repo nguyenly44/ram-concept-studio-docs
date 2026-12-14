@@ -1,12 +1,17 @@
 {
-  "title": "English Guide",
+  "title": "Rpex Studio",
+  "root": true,
   "pages": [
+    "---Overview & Project---",
     "index",
     "apex-project",
+    "---PT Slab & 3D Views---",
     "pt-tendons",
     "sections-3d",
+    "---Detailing & Printing---",
     "component-rebar",
     "printing-reports",
+    "---Reference---",
     "shortcuts"
   ]
 }

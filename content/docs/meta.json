@@ -1,5 +1,6 @@
 {
   "title": "Rpex Studio",
+  "root": true,
   "pages": [
     "---Tổng quan & Dự án---",
     "index",
@@ -11,8 +12,6 @@
     "component-rebar",
     "printing-reports",
     "---Tra cứu nhanh---",
-    "shortcuts",
-    "---English---",
-    "en"
+    "shortcuts"
   ]
 }
