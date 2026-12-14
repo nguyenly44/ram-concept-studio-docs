@@ -128,25 +128,25 @@ export default function VietnameseHomePage() {
             <span>Bên trong giao diện</span>
           </h2>
 
-          <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
-            <Link href="/docs/vi/component-rebar" className="fh-paper-card block p-4 transition hover:shadow-md">
+          <div className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-2">
+            <Link href="/docs/vi/component-rebar" className="group block transition hover:-translate-y-0.5">
               <img
                 src={`${basePath}/images/ui-component-rebar-panel.svg`}
                 alt="Giao diện bảng Component Rebar"
-                className="w-full rounded-lg"
+                className="w-full"
               />
-              <p className="font-hand mt-3 text-center text-2xl font-bold text-[var(--fh-ink)]">
+              <p className="font-hand mt-2 text-center text-2xl font-bold text-[var(--fh-ink)] group-hover:text-[var(--fh-brand)]">
                 Kéo thả Component Rebar
               </p>
             </Link>
 
-            <Link href="/docs/vi/sections-3d" className="fh-paper-card block p-4 transition hover:shadow-md">
+            <Link href="/docs/vi/sections-3d" className="group block transition hover:-translate-y-0.5">
               <img
                 src={`${basePath}/images/ui-section-3d.svg`}
                 alt="Giao diện Mặt cắt 2D và 3D"
-                className="w-full rounded-lg"
+                className="w-full"
               />
-              <p className="font-hand mt-3 text-center text-2xl font-bold text-[var(--fh-ink)]">
+              <p className="font-hand mt-2 text-center text-2xl font-bold text-[var(--fh-ink)] group-hover:text-[var(--fh-brand)]">
                 Mặt cắt 2D &amp; Khung nhìn 3D
               </p>
             </Link>

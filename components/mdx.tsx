@@ -13,16 +13,15 @@ export function Mindmap({
   caption?: string;
 }) {
   const fullSrc = src.startsWith('/') ? `${basePath}${src}` : src;
-  const isMindmap = src.includes('mindmap-');
   return (
-    <figure className={isMindmap ? 'my-6 text-center' : 'my-6 rounded-xl border border-fd-border bg-fd-card/90 p-3 text-center shadow-xs'}>
+    <figure className="my-6 text-center">
       <img
         src={fullSrc}
         alt={alt}
-        className="mx-auto w-full max-w-4xl rounded-lg"
+        className="mx-auto w-full max-w-4xl"
       />
       {caption && (
-        <figcaption className="font-editorial mt-2.5 text-sm text-fd-muted-foreground">
+        <figcaption className="font-editorial mt-2 text-sm text-fd-muted-foreground">
           {caption}
         </figcaption>
       )}

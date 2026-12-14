@@ -1,76 +1,74 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" fill="none">
-  <rect width="880" height="340" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <defs>
+    <filter id="sk" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="43" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.1" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
 
-  <!-- Left Panel: Markup Sheet Card with 3-dot Menu -->
-  <rect x="20" y="20" width="210" height="300" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
-  <rect x="20" y="20" width="210" height="36" rx="10" fill="#F1F5F9"/>
-  <text x="34" y="42" fill="#0F172A" font-family="Segoe UI" font-size="12" font-weight="800">Danh sách Sheet</text>
+  <g filter="url(#sk)">
+    <!-- Left Panel: Danh sách Sheet -->
+    <rect x="18" y="18" width="212" height="302" rx="12" fill="#ffffff" stroke="#25282e" stroke-width="2.2"/>
+    <line x1="18" y1="56" x2="230" y2="56" stroke="#d5d9df" stroke-width="1.5"/>
+    <rect x="30" y="68" width="188" height="40" rx="8" fill="#bae6fd" fill-opacity="0.45" stroke="#0284c7" stroke-width="2"/>
+    <!-- 3-dot dropdown -->
+    <rect x="120" y="106" width="98" height="58" rx="8" fill="#ffffff" stroke="#25282e" stroke-width="1.8"/>
+    <line x1="128" y1="135" x2="210" y2="135" stroke="#d5d9df" stroke-width="1.2"/>
+    <rect x="30" y="176" width="188" height="40" rx="8" fill="#ffffff" stroke="#636872" stroke-width="1.5"/>
 
-  <!-- Card 1 Active -->
-  <rect x="32" y="68" width="186" height="40" rx="7" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
-  <text x="44" y="92" fill="#0F172A" font-family="Segoe UI" font-size="11.5" font-weight="700">Markup 01</text>
-  <rect x="130" y="80" width="38" height="17" rx="4" fill="#FFFFFF"/>
-  <text x="149" y="92" text-anchor="middle" fill="#1D4ED8" font-family="Segoe UI" font-size="9.5" font-weight="700">Top</text>
-  <!-- 3 dots -->
-  <circle cx="200" cy="83" r="1.7" fill="#1E293B"/><circle cx="200" cy="88" r="1.7" fill="#1E293B"/><circle cx="200" cy="93" r="1.7" fill="#1E293B"/>
+    <!-- Center: Plan Canvas -->
+    <rect x="244" y="18" width="374" height="302" rx="12" fill="#ffffff" stroke="#25282e" stroke-width="2.2"/>
+    <rect x="266" y="48" width="330" height="244" rx="4" fill="#f8fafc" stroke="#636872" stroke-width="1.8"/>
+    <!-- Placed Rebar -->
+    <path d="M332 184 L332 162 L492 162 L492 184" stroke="#e5383f" stroke-width="3.2" fill="none"/>
+    <line x1="412" y1="120" x2="412" y2="206" stroke="#0284c7" stroke-width="2.2"/>
+    <circle cx="412" cy="162" r="5" fill="#e5383f"/>
+    <rect x="446" y="126" width="118" height="26" rx="6" fill="#ffe872" stroke="#25282e" stroke-width="1.6"/>
 
-  <!-- Dropdown Popup from 3 dots -->
-  <rect x="122" y="106" width="96" height="58" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
-  <text x="136" y="128" fill="#0F172A" font-family="Segoe UI" font-size="11" font-weight="600">Nhân bản</text>
-  <line x1="130" y1="136" x2="210" y2="136" stroke="#E2E8F0"/>
-  <text x="136" y="154" fill="#DC2626" font-family="Segoe UI" font-size="11" font-weight="600">Xóa</text>
+    <!-- Drag & Drop Arrow -->
+    <path d="M636 144 C 584 144, 578 162, 504 162" stroke="#005a9e" stroke-width="2.8" stroke-dasharray="6 4" fill="none"/>
+    <path d="M512 155 L501 162 L512 169" stroke="#005a9e" stroke-width="2.6" fill="none"/>
 
-  <!-- Card 2 -->
-  <rect x="32" y="176" width="186" height="40" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
-  <text x="44" y="200" fill="#334155" font-family="Segoe UI" font-size="11.5" font-weight="600">Markup 02</text>
-  <rect x="130" y="188" width="46" height="17" rx="4" fill="#EEF2F7"/>
-  <text x="153" y="200" text-anchor="middle" fill="#475569" font-family="Segoe UI" font-size="9.5">Bottom</text>
-  <circle cx="200" cy="191" r="1.6" fill="#64748B"/><circle cx="200" cy="196" r="1.6" fill="#64748B"/><circle cx="200" cy="201" r="1.6" fill="#64748B"/>
+    <!-- Right Panel: Component Thép -->
+    <rect x="632" y="18" width="230" height="302" rx="12" fill="#ffffff" stroke="#7c3aed" stroke-width="2.6"/>
+    <line x1="632" y1="90" x2="862" y2="90" stroke="#d5d9df" stroke-width="1.5"/>
+    <rect x="644" y="52" width="140" height="26" rx="7" fill="#ffe872" stroke="#25282e" stroke-width="1.8"/>
+    <rect x="792" y="52" width="56" height="26" rx="7" fill="#ffffff" stroke="#25282e" stroke-width="1.6"/>
 
-  <!-- Center: Plan Canvas -->
-  <rect x="244" y="20" width="374" height="300" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
-  <rect x="266" y="48" width="330" height="244" rx="4" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5"/>
-  <!-- Placed Rebar on Plan -->
-  <path d="M 332 184 L 332 162 L 492 162 L 492 184" stroke="#DC2626" stroke-width="3" fill="none"/>
-  <line x1="412" y1="120" x2="412" y2="206" stroke="#0284C7" stroke-width="2"/>
-  <circle cx="412" cy="162" r="4.5" fill="#DC2626"/>
-  <rect x="446" y="128" width="118" height="24" rx="5" fill="#FEF3C7" stroke="#F59E0B"/>
-  <text x="505" y="144" text-anchor="middle" fill="#92400E" font-family="Segoe UI" font-size="10.5" font-weight="700">13-N12-200 T1</text>
+    <rect x="644" y="102" width="206" height="62" rx="9" fill="#e9d5ff" fill-opacity="0.4" stroke="#7c3aed" stroke-width="2"/>
+    <rect x="796" y="118" width="44" height="24" rx="6" fill="#ffffff" stroke="#7c3aed" stroke-width="1.6"/>
 
-  <!-- Drag & Drop Curved Arrow -->
-  <path d="M 636 144 C 584 144, 578 162, 504 162" stroke="#005A9E" stroke-width="2.4" stroke-dasharray="5 3" fill="none"/>
-  <polygon points="498,162 508,156 508,168" fill="#005A9E"/>
-  <rect x="526" y="170" width="84" height="22" rx="11" fill="#005A9E"/>
-  <text x="568" y="185" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI" font-size="10" font-weight="700">Kéo thả vào</text>
+    <rect x="644" y="174" width="206" height="62" rx="9" fill="#ffffff" stroke="#25282e" stroke-width="1.6"/>
+    <rect x="796" y="190" width="44" height="24" rx="6" fill="#ffffff" stroke="#25282e" stroke-width="1.4"/>
 
-  <!-- Right Panel: Component Rebar Library -->
-  <rect x="632" y="20" width="228" height="300" rx="10" fill="#FFFFFF" stroke="#005A9E" stroke-width="1.8"/>
-  <rect x="632" y="20" width="228" height="72" rx="10" fill="#F8FAFC"/>
-  <line x1="632" y1="92" x2="860" y2="92" stroke="#E2E8F0"/>
-  <text x="646" y="42" fill="#0F172A" font-family="Segoe UI" font-size="12.5" font-weight="800">Component Thép</text>
-  <rect x="646" y="54" width="136" height="26" rx="6" fill="#005A9E"/>
-  <text x="714" y="71" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI" font-size="10.5" font-weight="700">+ Tạo Component</text>
-  <rect x="790" y="54" width="56" height="26" rx="6" fill="#FFFFFF" stroke="#94A3B8"/>
-  <text x="818" y="71" text-anchor="middle" fill="#0F172A" font-family="Segoe UI" font-size="10.5" font-weight="700">JSON</text>
+    <rect x="644" y="246" width="206" height="60" rx="9" fill="#ffffff" stroke="#25282e" stroke-width="1.6"/>
+    <rect x="796" y="262" width="44" height="24" rx="6" fill="#ffffff" stroke="#25282e" stroke-width="1.4"/>
+  </g>
 
-  <!-- Component Card 1 -->
-  <rect x="644" y="104" width="204" height="62" rx="8" fill="#EFF6FF" stroke="#3B82F6"/>
-  <text x="656" y="124" fill="#0F172A" font-family="Segoe UI" font-size="11" font-weight="700">Straight Bar T1</text>
-  <text x="656" y="140" fill="#475569" font-family="Segoe UI" font-size="9.5">N12@200 • L=3200</text>
-  <rect x="796" y="120" width="42" height="24" rx="5" fill="#FFFFFF" stroke="#2563EB"/>
-  <text x="817" y="136" text-anchor="middle" fill="#005A9E" font-family="Segoe UI" font-size="10" font-weight="700">Vẽ</text>
+  <text x="34" y="42" fill="#25282e" font-family="'Segoe Print', Georgia, serif" font-size="14" font-weight="700">Danh sách Sheet</text>
+  <text x="42" y="92" fill="#25282e" font-family="Georgia, serif" font-size="12" font-weight="700">Markup 01</text>
+  <text x="150" y="92" text-anchor="middle" fill="#0369a1" font-family="Georgia, serif" font-size="10.5" font-weight="700">Top</text>
+  <circle cx="202" cy="83" r="1.8" fill="#25282e"/><circle cx="202" cy="88" r="1.8" fill="#25282e"/><circle cx="202" cy="93" r="1.8" fill="#25282e"/>
+  <text x="134" y="126" fill="#25282e" font-family="Georgia, serif" font-size="11.5" font-weight="600">Nhân bản</text>
+  <text x="134" y="153" fill="#e5383f" font-family="Georgia, serif" font-size="11.5" font-weight="600">Xóa</text>
+  <text x="42" y="200" fill="#636872" font-family="Georgia, serif" font-size="12">Markup 02</text>
 
-  <!-- Component Card 2 -->
-  <rect x="644" y="176" width="204" height="62" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
-  <text x="656" y="196" fill="#0F172A" font-family="Segoe UI" font-size="11" font-weight="700">U-Hook Bar T1</text>
-  <text x="656" y="212" fill="#475569" font-family="Segoe UI" font-size="9.5">N16@200 • Móc 250</text>
-  <rect x="796" y="192" width="42" height="24" rx="5" fill="#FFFFFF" stroke="#94A3B8"/>
-  <text x="817" y="208" text-anchor="middle" fill="#0F172A" font-family="Segoe UI" font-size="10" font-weight="700">Vẽ</text>
+  <text x="505" y="143" text-anchor="middle" fill="#25282e" font-family="Georgia, serif" font-size="11" font-weight="700">13-N12-200 T1</text>
+  <text x="562" y="188" text-anchor="middle" fill="#005a9e" font-family="'Segoe Print', Georgia, serif" font-size="13" font-weight="700">Kéo thả vào</text>
 
-  <!-- Component Card 3 -->
-  <rect x="644" y="248" width="204" height="60" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
-  <text x="656" y="268" fill="#0F172A" font-family="Segoe UI" font-size="11" font-weight="700">Hairpin Edge Bar</text>
-  <text x="656" y="284" fill="#475569" font-family="Segoe UI" font-size="9.5">N12@200 • Thép biên</text>
-  <rect x="796" y="264" width="42" height="24" rx="5" fill="#FFFFFF" stroke="#94A3B8"/>
-  <text x="817" y="280" text-anchor="middle" fill="#0F172A" font-family="Segoe UI" font-size="10" font-weight="700">Vẽ</text>
+  <text x="646" y="41" fill="#25282e" font-family="'Segoe Print', Georgia, serif" font-size="14" font-weight="700">Component Thép</text>
+  <text x="714" y="69" text-anchor="middle" fill="#25282e" font-family="Georgia, serif" font-size="11" font-weight="700">+ Tạo Component</text>
+  <text x="820" y="69" text-anchor="middle" fill="#25282e" font-family="Georgia, serif" font-size="11" font-weight="700">JSON</text>
+
+  <text x="656" y="123" fill="#25282e" font-family="Georgia, serif" font-size="12" font-weight="700">Straight Bar T1</text>
+  <text x="656" y="141" fill="#636872" font-family="Georgia, serif" font-size="10.5">N12@200 • L=3200</text>
+  <text x="818" y="134" text-anchor="middle" fill="#6d28d9" font-family="Georgia, serif" font-size="11" font-weight="700">Vẽ</text>
+
+  <text x="656" y="195" fill="#25282e" font-family="Georgia, serif" font-size="12" font-weight="700">U-Hook Bar T1</text>
+  <text x="656" y="213" fill="#636872" font-family="Georgia, serif" font-size="10.5">N16@200 • Móc 250</text>
+  <text x="818" y="206" text-anchor="middle" fill="#25282e" font-family="Georgia, serif" font-size="11" font-weight="700">Vẽ</text>
+
+  <text x="656" y="267" fill="#25282e" font-family="Georgia, serif" font-size="12" font-weight="700">Hairpin Thép biên</text>
+  <text x="656" y="285" fill="#636872" font-family="Georgia, serif" font-size="10.5">N12@200 • Thép biên</text>
+  <text x="818" y="278" text-anchor="middle" fill="#25282e" font-family="Georgia, serif" font-size="11" font-weight="700">Vẽ</text>
 </svg>

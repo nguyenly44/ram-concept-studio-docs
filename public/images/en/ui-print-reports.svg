@@ -1,52 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 310" fill="none">
-  <rect width="880" height="310" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <defs>
+    <filter id="sk" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="57" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.1" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
 
-  <!-- Left: Report Sections Tree -->
-  <rect x="24" y="24" width="290" height="262" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
-  <rect x="24" y="24" width="290" height="38" rx="10" fill="#F1F5F9"/>
-  <text x="40" y="48" fill="#0F172A" font-family="Segoe UI" font-size="12.5" font-weight="800">Report Sections Tree</text>
+  <g filter="url(#sk)">
+    <!-- Left: Report Tree -->
+    <rect x="20" y="20" width="294" height="270" rx="12" fill="#ffffff" stroke="#25282e" stroke-width="2.2"/>
+    <line x1="20" y1="60" x2="314" y2="60" stroke="#d5d9df" stroke-width="1.5"/>
+    <rect x="36" y="74" width="15" height="15" rx="3" fill="#005a9e" stroke="#25282e" stroke-width="1.4"/>
+    <rect x="36" y="106" width="15" height="15" rx="3" fill="#005a9e" stroke="#25282e" stroke-width="1.4"/>
+    <rect x="36" y="138" width="15" height="15" rx="3" fill="#005a9e" stroke="#25282e" stroke-width="1.4"/>
+    <rect x="36" y="170" width="15" height="15" rx="3" fill="#005a9e" stroke="#25282e" stroke-width="1.4"/>
+    <rect x="36" y="216" width="262" height="56" rx="9" fill="#ffe872" fill-opacity="0.55" stroke="#25282e" stroke-width="1.6"/>
 
-  <g font-family="Segoe UI" font-size="11.5" fill="#1E293B">
-    <rect x="38" y="74" width="14" height="14" rx="3" fill="#005A9E"/>
-    <path d="M41 81L44 84L49 78" stroke="#FFF" stroke-width="1.8" stroke-linecap="round"/>
-    <text x="60" y="85" font-weight="700">1. Cover &amp; Project Info</text>
+    <!-- Sketch Arrow -->
+    <path d="M322 155 Q 360 150, 396 155" stroke="#25282e" stroke-width="2.8" fill="none"/>
+    <path d="M388 148 L399 155 L388 162" stroke="#25282e" stroke-width="2.6" fill="none"/>
+    <rect x="328" y="118" width="64" height="24" rx="6" fill="#ffe872" stroke="#25282e" stroke-width="1.6"/>
 
-    <rect x="38" y="106" width="14" height="14" rx="3" fill="#005A9E"/>
-    <path d="M41 113L44 116L49 110" stroke="#FFF" stroke-width="1.8" stroke-linecap="round"/>
-    <text x="60" y="117" font-weight="700">2. Tendon Layout (Lat / Lon)</text>
-
-    <rect x="38" y="138" width="14" height="14" rx="3" fill="#005A9E"/>
-    <path d="M41 145L44 148L49 142" stroke="#FFF" stroke-width="1.8" stroke-linecap="round"/>
-    <text x="60" y="149" font-weight="700">3. Service Deflection (SLS)</text>
-
-    <rect x="38" y="170" width="14" height="14" rx="3" fill="#005A9E"/>
-    <path d="M41 177L44 180L49 174" stroke="#FFF" stroke-width="1.8" stroke-linecap="round"/>
-    <text x="60" y="181" font-weight="700">4. Punching Shear &amp; Rebar</text>
+    <!-- Right: Native A4 PDF Sheet -->
+    <rect x="412" y="20" width="448" height="270" rx="12" fill="#ffffff" stroke="#005a9e" stroke-width="2.4"/>
+    <rect x="430" y="38" width="412" height="234" fill="#ffffff" stroke="#25282e" stroke-width="1.6"/>
+    <rect x="454" y="62" width="364" height="150" fill="#f8fafc" stroke="#636872" stroke-width="1.4"/>
+    <line x1="466" y1="88" x2="806" y2="88" stroke="#e5383f" stroke-width="2"/>
+    <line x1="466" y1="136" x2="806" y2="136" stroke="#e5383f" stroke-width="2"/>
+    <line x1="466" y1="184" x2="806" y2="184" stroke="#e5383f" stroke-width="2"/>
+    <line x1="430" y1="234" x2="842" y2="234" stroke="#25282e" stroke-width="1.6"/>
   </g>
 
-  <rect x="38" y="216" width="262" height="54" rx="8" fill="#EFF6FF" stroke="#93C5FD"/>
-  <text x="52" y="238" fill="#005A9E" font-family="Segoe UI" font-size="11" font-weight="700">Print Scale: 1 : 100</text>
-  <text x="52" y="256" fill="#475569" font-family="Segoe UI" font-size="10">Standard A4 Landscape (297 × 210 mm)</text>
-
-  <!-- Arrow -->
-  <path d="M322 155 H396" stroke="#005A9E" stroke-width="3" stroke-linecap="round"/>
-  <polygon points="402,155 391,148 391,162" fill="#005A9E"/>
-  <rect x="328" y="122" width="62" height="22" rx="6" fill="#005A9E"/>
-  <text x="359" y="137" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI" font-size="10" font-weight="700">Ctrl + P</text>
-
-  <!-- Right: Native A4 PDF Output Preview -->
-  <rect x="412" y="24" width="444" height="262" rx="10" fill="#FFFFFF" stroke="#005A9E" stroke-width="1.6"/>
-  <!-- Sheet Border inside A4 -->
-  <rect x="430" y="40" width="408" height="230" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
-  <!-- Plan graphic -->
-  <rect x="454" y="64" width="360" height="148" fill="#F8FAFC" stroke="#64748B" stroke-width="1.2"/>
-  <g stroke="#EA580C" stroke-width="1.8">
-    <line x1="466" y1="90" x2="802" y2="90"/>
-    <line x1="466" y1="138" x2="802" y2="138"/>
-    <line x1="466" y1="186" x2="802" y2="186"/>
+  <text x="38" y="45" fill="#25282e" font-family="'Segoe Print', Georgia, serif" font-size="14.5" font-weight="700">Report Sections Tree</text>
+  <g font-family="Georgia, serif" font-size="12" fill="#25282e" font-weight="600">
+    <text x="60" y="86">1. Cover &amp; Project Info</text>
+    <text x="60" y="118">2. Tendon Layout (Lat / Lon)</text>
+    <text x="60" y="150">3. Service Deflection (SLS)</text>
+    <text x="60" y="182">4. Punching Shear &amp; Rebar</text>
   </g>
-  <!-- Title Block Bar -->
-  <line x1="430" y1="232" x2="838" y2="232" stroke="#334155" stroke-width="1.4"/>
-  <text x="444" y="254" fill="#0F172A" font-family="Segoe UI" font-size="11" font-weight="800">RPEX STUDIO — RAM CONCEPT 2025 PDF REPORT</text>
-  <text x="824" y="254" text-anchor="end" fill="#005A9E" font-family="Segoe UI" font-size="10.5" font-weight="700">A4 Landscape</text>
+  <text x="50" y="239" fill="#25282e" font-family="Georgia, serif" font-size="11.5" font-weight="700">Print Scale: 1 : 100</text>
+  <text x="50" y="258" fill="#636872" font-family="Georgia, serif" font-size="10.5">Standard A4 Landscape (297 × 210 mm)</text>
+
+  <text x="360" y="134" text-anchor="middle" fill="#25282e" font-family="Georgia, serif" font-size="11" font-weight="700">Ctrl + P</text>
+  <text x="444" y="256" fill="#25282e" font-family="'Segoe Print', Georgia, serif" font-size="12" font-weight="700">RPEX STUDIO — RAM CONCEPT 2025 PDF</text>
+  <text x="828" y="256" text-anchor="end" fill="#005a9e" font-family="Georgia, serif" font-size="11" font-weight="700">A4 Landscape</text>
 </svg>

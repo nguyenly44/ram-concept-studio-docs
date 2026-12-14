@@ -125,25 +125,25 @@ export default function HomePage() {
           <span>Inside the Studio</span>
         </h2>
 
-        <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
-          <Link href="/docs/component-rebar" className="fh-paper-card block p-4 transition hover:shadow-md">
+        <div className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-2">
+          <Link href="/docs/component-rebar" className="group block transition hover:-translate-y-0.5">
             <img
               src={`${basePath}/images/en/ui-component-rebar-panel.svg`}
               alt="Component Rebar Panel UI"
-              className="w-full rounded-lg"
+              className="w-full"
             />
-            <p className="font-hand mt-3 text-center text-2xl font-bold text-[var(--fh-ink)]">
+            <p className="font-hand mt-2 text-center text-2xl font-bold text-[var(--fh-ink)] group-hover:text-[var(--fh-brand)]">
               Drag &amp; Drop Component Rebar
             </p>
           </Link>
 
-          <Link href="/docs/sections-3d" className="fh-paper-card block p-4 transition hover:shadow-md">
+          <Link href="/docs/sections-3d" className="group block transition hover:-translate-y-0.5">
             <img
               src={`${basePath}/images/en/ui-section-3d.svg`}
               alt="2D Section and 3D Solid View"
-              className="w-full rounded-lg"
+              className="w-full"
             />
-            <p className="font-hand mt-3 text-center text-2xl font-bold text-[var(--fh-ink)]">
+            <p className="font-hand mt-2 text-center text-2xl font-bold text-[var(--fh-ink)] group-hover:text-[var(--fh-brand)]">
               2D Sections &amp; 3D Solid View
             </p>
           </Link>
