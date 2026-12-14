@@ -9,6 +9,8 @@ export default defineConfig({
   lastUpdated: true,
   cleanUrls: true,
   themeConfig: {
+    logo: '/logo.svg',
+    siteTitle: 'RAM Concept Studio',
     search: {
       provider: 'local'
     },
@@ -28,6 +30,7 @@ export default defineConfig({
         sidebar: [
           {
             text: 'Tổng quan & Dự án',
+            collapsed: false,
             items: [
               { text: 'Bắt đầu nhanh', link: '/guide/getting-started' },
               { text: 'Tệp .cpt & .apex + Đồng bộ RAM', link: '/guide/apex-project' }
@@ -35,6 +38,7 @@ export default defineConfig({
           },
           {
             text: 'Thiết kế sàn PT & 3D',
+            collapsed: false,
             items: [
               { text: 'Vẽ mới & Chỉnh sửa cáp PT', link: '/guide/pt-tendons' },
               { text: 'Mặt cắt 2D & Khung nhìn 3D', link: '/guide/sections-3d' }
@@ -42,13 +46,15 @@ export default defineConfig({
           },
           {
             text: 'Triển khai thép & Báo cáo',
+            collapsed: false,
             items: [
-              { text: 'Markup & Component Rebar (JSON Revit)', link: '/guide/component-rebar' },
+              { text: 'Markup & Component Rebar', link: '/guide/component-rebar' },
               { text: 'In ấn & Xuất PDF chuẩn RAM', link: '/guide/printing-reports' }
             ]
           },
           {
             text: 'Tra cứu nhanh',
+            collapsed: false,
             items: [
               { text: 'Phím tắt & Bắt điểm (Snap)', link: '/guide/shortcuts' }
             ]
@@ -72,13 +78,15 @@ export default defineConfig({
         sidebar: [
           {
             text: 'Overview & Project',
+            collapsed: false,
             items: [
               { text: 'Quick Start', link: '/en/guide/getting-started' },
-              { text: '.cpt & .apex Sidecar + RAM Sync', link: '/en/guide/apex-project' }
+              { text: '.cpt & .apex Sidecar + Sync', link: '/en/guide/apex-project' }
             ]
           },
           {
             text: 'PT Slab & 3D Views',
+            collapsed: false,
             items: [
               { text: 'Drawing & Editing PT Tendons', link: '/en/guide/pt-tendons' },
               { text: '2D Sections & 3D Solid View', link: '/en/guide/sections-3d' }
@@ -86,13 +94,15 @@ export default defineConfig({
           },
           {
             text: 'Detailing & Reports',
+            collapsed: false,
             items: [
-              { text: 'Markup & Component Rebar (Revit JSON)', link: '/en/guide/component-rebar' },
-              { text: 'Printing & Native RAM PDF Export', link: '/en/guide/printing-reports' }
+              { text: 'Markup & Component Rebar', link: '/en/guide/component-rebar' },
+              { text: 'Printing & Native RAM PDF', link: '/en/guide/printing-reports' }
             ]
           },
           {
             text: 'Reference',
+            collapsed: false,
             items: [
               { text: 'Shortcuts & Object Snaps', link: '/en/guide/shortcuts' }
             ]
