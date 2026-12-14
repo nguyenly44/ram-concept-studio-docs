@@ -3,26 +3,26 @@ import { basePath } from '@/lib/shared';
 
 const cards = [
   {
-    title: 'File .cpt + .apex',
-    desc: 'Mở file RAM như bình thường — tự lưu Markup, thép, mặt cắt & thay đổi chờ Sync.',
+    title: 'Paired .cpt + .apex',
+    desc: 'Open .cpt as usual — Markups, 2D Rebar, sections, and pending sync changes save automatically.',
     href: '/docs/apex-project',
     accent: 'border-sky-500/30 hover:border-sky-500',
   },
   {
-    title: 'Vẽ & Sửa cáp PT',
-    desc: 'Vẽ mới sợi PT (DT), Move, Copy, Align, Trim và sửa cao độ trực tiếp trên mặt cắt.',
+    title: 'Draw & Edit PT Tendons',
+    desc: 'Draw new PT tendons (DT), Move, Copy, Align, Trim, and edit elevations directly in sections.',
     href: '/docs/pt-tendons',
     accent: 'border-orange-500/30 hover:border-orange-500',
   },
   {
     title: 'Component Rebar',
-    desc: 'Mở thư viện bên phải, kéo thả hoặc tạo mẫu thép mới, xuất JSON cho Revit vẽ lại.',
+    desc: 'Open the right library, drag & drop or create custom rebar components, export JSON for Revit.',
     href: '/docs/component-rebar',
     accent: 'border-violet-500/30 hover:border-violet-500',
   },
   {
-    title: 'Phím tắt & Bắt điểm',
-    desc: 'Tra cứu nhanh 4 nhóm phím tắt 2 chữ cái kiểu Revit và ghi đè bắt điểm 1 lần.',
+    title: 'Shortcuts & Snaps',
+    desc: 'Quick visual mindmap of 2-letter Revit shortcuts and one-shot object snaps.',
     href: '/docs/shortcuts',
     accent: 'border-emerald-500/30 hover:border-emerald-500',
   },
@@ -40,20 +40,20 @@ export default function HomePage() {
           href="/docs"
           className="rounded-lg bg-[#005A9E] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#0369A1]"
         >
-          Bắt đầu nhanh
+          Quick Start
         </Link>
         <Link
           href="/docs/shortcuts"
           className="rounded-lg border border-fd-border bg-fd-card px-5 py-2.5 text-sm font-semibold text-fd-foreground transition hover:bg-fd-accent"
         >
-          Sơ đồ phím tắt
+          Shortcuts Mindmap
         </Link>
       </div>
 
       <div className="mt-8 w-full rounded-2xl border border-fd-border bg-fd-card p-3 shadow-sm">
         <img
-          src={`${basePath}/images/mindmap-overview.svg`}
-          alt="Mindmap tổng quan Rpex Studio"
+          src={`${basePath}/images/en/mindmap-overview.svg`}
+          alt="Rpex Studio Overview Mindmap"
           className="mx-auto w-full rounded-xl"
         />
       </div>

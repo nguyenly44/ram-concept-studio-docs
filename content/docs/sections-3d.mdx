@@ -1,21 +1,21 @@
 ---
-title: Mặt cắt 2D & Khung nhìn 3D
-description: Cắt mặt cắt dọc cáp, sửa cao độ trực tiếp và xoay mô hình 3D
+title: 2D Sections & 3D View
+description: Cut sections along tendons, edit elevations inline, and inspect 3D solid views
 ---
 
 <Mindmap
-  src="/images/ui-section-3d.svg"
-  alt="Giao diện Mặt bằng 2D, Mặt cắt A-A sửa cao độ trực tiếp và Khung nhìn 3D"
-  caption="Trái: Cắt tuyến A-A (SC) và click trực tiếp số mm để sửa cao độ • Phải: Khối 3D kèm ViewCube và Section Box."
+  src="/images/en/ui-section-3d.svg"
+  alt="2D Plan, Section A-A inline elevation editor, and 3D Solid View"
+  caption="Left: Cut section A-A (SC) and click mm label to edit inline • Right: 3D solid view with ViewCube & Section Box."
 />
 
-## Mặt cắt 2D (<Kbd>SC</Kbd>)
+## 2D Sections (<Kbd>SC</Kbd>)
 
-- Chọn sợi cáp rồi gõ <Kbd>SC</Kbd> để cắt mặt cắt dọc theo đúng tuyến cáp.
-- **Sửa cao độ trực tiếp**: Click vào số cao độ trên mặt cắt để gõ giá trị `mm` mới rồi bấm <Kbd>Enter</Kbd>.
-- Mọi mặt cắt `A-A`, `B-B` đều được lưu tự động trong file `.apex`.
+- Select a tendon and type <Kbd>SC</Kbd> to cut a section along its path.
+- **Inline elevation edit**: Click any elevation label on the section view, enter the new `mm` value, and press <Kbd>Enter</Kbd>.
+- All named sections (`A-A`, `B-B`) are saved automatically in `.apex`.
 
-## Khung nhìn 3D
+## 3D Solid View
 
-- Chuyển nhanh giữa **Plan**, **3D**, **Plan + Section**, và **Plan + 3D + Section**.
-- Bật **Section Box** để cắt khối 3D theo đúng phạm vi mặt cắt đang xem.
+- Switch layouts between **Plan**, **3D**, **Plan + Section**, and **Plan + 3D + Section**.
+- Enable **Section Box** to crop the 3D solid to the active section range.

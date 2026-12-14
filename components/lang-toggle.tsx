@@ -3,26 +3,26 @@
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 
-function isEnglishPath(pathname: string) {
+function isVietnamesePath(pathname: string) {
   return (
-    pathname === '/en' ||
-    pathname.startsWith('/en/') ||
-    pathname === '/docs/en' ||
-    pathname.startsWith('/docs/en/')
+    pathname === '/vi' ||
+    pathname.startsWith('/vi/') ||
+    pathname === '/docs/vi' ||
+    pathname.startsWith('/docs/vi/')
   );
 }
 
 export function NavQuickLinks() {
   const pathname = usePathname() || '/';
-  const isEn = isEnglishPath(pathname);
+  const isVi = isVietnamesePath(pathname);
 
   return (
     <div className="inline-flex items-center gap-4 text-sm font-medium text-fd-muted-foreground">
-      <Link href={isEn ? '/docs/en' : '/docs'} className="transition hover:text-fd-foreground">
-        {isEn ? 'Guide' : 'Hướng dẫn'}
+      <Link href={isVi ? '/docs/vi' : '/docs'} className="transition hover:text-fd-foreground">
+        {isVi ? 'Hướng dẫn' : 'Guide'}
       </Link>
-      <Link href={isEn ? '/docs/en/shortcuts' : '/docs/shortcuts'} className="transition hover:text-fd-foreground">
-        {isEn ? 'Shortcuts' : 'Phím tắt'}
+      <Link href={isVi ? '/docs/vi/shortcuts' : '/docs/shortcuts'} className="transition hover:text-fd-foreground">
+        {isVi ? 'Phím tắt' : 'Shortcuts'}
       </Link>
     </div>
   );
@@ -31,25 +31,25 @@ export function NavQuickLinks() {
 export function LangToggle() {
   const pathname = usePathname() || '/';
   const router = useRouter();
-  const isEn = isEnglishPath(pathname);
+  const isVi = isVietnamesePath(pathname);
 
   const toggle = () => {
     let target: string;
-    if (isEn) {
-      if (pathname === '/en' || pathname === '/en/') {
+    if (isVi) {
+      if (pathname === '/vi' || pathname === '/vi/') {
         target = '/';
-      } else if (pathname.startsWith('/docs/en')) {
-        target = pathname.replace('/docs/en', '/docs') || '/docs';
+      } else if (pathname.startsWith('/docs/vi')) {
+        target = pathname.replace('/docs/vi', '/docs') || '/docs';
       } else {
         target = '/';
       }
     } else {
       if (pathname === '/' || pathname === '') {
-        target = '/en';
+        target = '/vi';
       } else if (pathname.startsWith('/docs')) {
-        target = pathname.replace('/docs', '/docs/en');
+        target = pathname.replace('/docs', '/docs/vi');
       } else {
-        target = '/en';
+        target = '/vi';
       }
     }
     router.push(target);
@@ -59,12 +59,12 @@ export function LangToggle() {
     <button
       type="button"
       onClick={toggle}
-      title={isEn ? 'Chuyển sang Tiếng Việt' : 'Switch to English'}
+      title={isVi ? 'Switch to English' : 'Chuyển sang Tiếng Việt'}
       className="inline-flex h-7 items-center gap-1 rounded-full border border-fd-border bg-fd-card px-2.5 text-xs font-bold text-fd-foreground transition hover:bg-fd-accent cursor-pointer"
     >
-      <span className={!isEn ? 'text-[#005A9E] dark:text-sky-400' : 'text-fd-muted-foreground'}>VN</span>
+      <span className={!isVi ? 'text-[#005A9E] dark:text-sky-400' : 'text-fd-muted-foreground'}>EN</span>
       <span className="text-fd-border">/</span>
-      <span className={isEn ? 'text-[#005A9E] dark:text-sky-400' : 'text-fd-muted-foreground'}>EN</span>
+      <span className={isVi ? 'text-[#005A9E] dark:text-sky-400' : 'text-fd-muted-foreground'}>VN</span>
     </button>
   );
 }

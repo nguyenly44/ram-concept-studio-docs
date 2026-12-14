@@ -10,10 +10,10 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: `${appName} — Hướng dẫn sử dụng`,
+    default: `${appName} — User Guide`,
     template: `%s | ${appName}`,
   },
-  description: 'Tài liệu hướng dẫn trực quan Rpex Studio — Sàn PT, Component Rebar & Tệp .apex',
+  description: 'Rpex Studio visual user guide — PT Slabs, Component Rebar & .apex Project Files',
   icons: {
     icon: `${basePath}/logo.svg`,
   },
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 
 export default function Layout({ children }: LayoutProps<'/'>) {
   return (
-    <html lang="vi" className={inter.className} suppressHydrationWarning>
+    <html lang="en" className={inter.className} suppressHydrationWarning>
       <body className="flex flex-col min-h-screen">
         <Provider>{children}</Provider>
       </body>

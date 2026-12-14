@@ -2,16 +2,16 @@
   "title": "Rpex Studio",
   "root": true,
   "pages": [
-    "---Tổng quan & Dự án---",
+    "---Overview & Project---",
     "index",
     "apex-project",
-    "---Thiết kế sàn PT & 3D---",
+    "---PT Slab & 3D Views---",
     "pt-tendons",
     "sections-3d",
-    "---Triển khai thép & In ấn---",
+    "---Detailing & Printing---",
     "component-rebar",
     "printing-reports",
-    "---Tra cứu nhanh---",
+    "---Reference---",
     "shortcuts"
   ]
 }
