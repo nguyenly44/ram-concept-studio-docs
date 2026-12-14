@@ -55,7 +55,7 @@ export default function EnglishHomePage() {
 
         <div className="mt-8 w-full rounded-2xl border border-fd-border bg-fd-card p-3 shadow-sm">
           <img
-            src={`${basePath}/images/mindmap-overview.svg`}
+            src={`${basePath}/images/en/mindmap-overview.svg`}
             alt="Rpex Studio Overview Mindmap"
             className="mx-auto w-full rounded-xl"
           />

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" fill="none">
+  <rect width="900" height="320" rx="16" fill="#F8FAFC" stroke="#E2E8F0"/>
+
+  <!-- Left Node: Open .cpt -->
+  <rect x="34" y="114" width="182" height="92" rx="14" fill="#FFFFFF" stroke="#334155" stroke-width="2"/>
+  <text x="125" y="150" text-anchor="middle" fill="#0F172A" font-family="Segoe UI" font-size="15" font-weight="800">1. Open .cpt File</text>
+  <text x="125" y="174" text-anchor="middle" fill="#475569" font-family="Segoe UI" font-size="11">Open as usual</text>
+  <text x="125" y="191" text-anchor="middle" fill="#64748B" font-family="Segoe UI" font-size="10">Original file stays safe</text>
+
+  <!-- Connector to Center -->
+  <path d="M218 160 H294" stroke="#005A9E" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="300,160 289,153 289,167" fill="#005A9E"/>
+
+  <!-- Center Node: .apex Hub -->
+  <rect x="304" y="102" width="196" height="116" rx="16" fill="#005A9E"/>
+  <text x="402" y="142" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI" font-size="16" font-weight="800">2. .apex File</text>
+  <text x="402" y="165" text-anchor="middle" fill="#E0F2FE" font-family="Segoe UI" font-size="11.5">Same folder as .cpt</text>
+  <text x="402" y="186" text-anchor="middle" fill="#BAE6FD" font-family="Segoe UI" font-size="10.5">Exists → Auto-load</text>
+  <text x="402" y="203" text-anchor="middle" fill="#BAE6FD" font-family="Segoe UI" font-size="10.5">Missing → Auto-create</text>
+
+  <!-- Mindmap branches to Right items -->
+  <path d="M500 132 C 556 132, 560 56, 608 56" stroke="#0284C7" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M500 150 C 556 150, 560 124, 608 124" stroke="#7C3AED" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M500 170 C 556 170, 560 196, 608 196" stroke="#059669" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M500 188 C 556 188, 560 264, 608 264" stroke="#EA580C" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- Right Leaf Nodes -->
+  <rect x="610" y="34" width="256" height="44" rx="11" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.5"/>
+  <text x="738" y="61" text-anchor="middle" fill="#0369A1" font-family="Segoe UI" font-size="12" font-weight="700">Markup &amp; Component Rebar</text>
+
+  <rect x="610" y="102" width="256" height="44" rx="11" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.5"/>
+  <text x="738" y="129" text-anchor="middle" fill="#6D28D9" font-family="Segoe UI" font-size="12" font-weight="700">Ref Lines, Dims &amp; Notes</text>
+
+  <rect x="610" y="174" width="256" height="44" rx="11" fill="#D1FAE5" stroke="#059669" stroke-width="1.5"/>
+  <text x="738" y="201" text-anchor="middle" fill="#047857" font-family="Segoe UI" font-size="12" font-weight="700">2D Sections &amp; Slab Colours</text>
+
+  <rect x="610" y="242" width="256" height="44" rx="11" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.5"/>
+  <text x="738" y="269" text-anchor="middle" fill="#C2410C" font-family="Segoe UI" font-size="12" font-weight="700">Queued Edits Waiting for Sync</text>
+</svg>

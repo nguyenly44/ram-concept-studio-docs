@@ -1,16 +1,37 @@
 'use client';
 
+import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
+
+function isEnglishPath(pathname: string) {
+  return (
+    pathname === '/en' ||
+    pathname.startsWith('/en/') ||
+    pathname === '/docs/en' ||
+    pathname.startsWith('/docs/en/')
+  );
+}
+
+export function NavQuickLinks() {
+  const pathname = usePathname() || '/';
+  const isEn = isEnglishPath(pathname);
+
+  return (
+    <div className="inline-flex items-center gap-4 text-sm font-medium text-fd-muted-foreground">
+      <Link href={isEn ? '/docs/en' : '/docs'} className="transition hover:text-fd-foreground">
+        {isEn ? 'Guide' : 'Hướng dẫn'}
+      </Link>
+      <Link href={isEn ? '/docs/en/shortcuts' : '/docs/shortcuts'} className="transition hover:text-fd-foreground">
+        {isEn ? 'Shortcuts' : 'Phím tắt'}
+      </Link>
+    </div>
+  );
+}
 
 export function LangToggle() {
   const pathname = usePathname() || '/';
   const router = useRouter();
-
-  const isEn =
-    pathname === '/en' ||
-    pathname.startsWith('/en/') ||
-    pathname === '/docs/en' ||
-    pathname.startsWith('/docs/en/');
+  const isEn = isEnglishPath(pathname);
 
   const toggle = () => {
     let target: string;

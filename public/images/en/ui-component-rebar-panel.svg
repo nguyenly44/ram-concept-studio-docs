@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" fill="none">
+  <rect width="880" height="340" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+
+  <!-- Left Panel: Markup Sheet Card with 3-dot Menu -->
+  <rect x="20" y="20" width="210" height="300" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="20" y="20" width="210" height="36" rx="10" fill="#F1F5F9"/>
+  <text x="34" y="42" fill="#0F172A" font-family="Segoe UI" font-size="12" font-weight="800">Markup Sheets</text>
+
+  <!-- Card 1 Active -->
+  <rect x="32" y="68" width="186" height="40" rx="7" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="44" y="92" fill="#0F172A" font-family="Segoe UI" font-size="11.5" font-weight="700">Markup 01</text>
+  <rect x="130" y="80" width="38" height="17" rx="4" fill="#FFFFFF"/>
+  <text x="149" y="92" text-anchor="middle" fill="#1D4ED8" font-family="Segoe UI" font-size="9.5" font-weight="700">Top</text>
+  <!-- 3 dots -->
+  <circle cx="200" cy="83" r="1.7" fill="#1E293B"/><circle cx="200" cy="88" r="1.7" fill="#1E293B"/><circle cx="200" cy="93" r="1.7" fill="#1E293B"/>
+
+  <!-- Dropdown Popup from 3 dots -->
+  <rect x="122" y="106" width="96" height="58" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <text x="136" y="128" fill="#0F172A" font-family="Segoe UI" font-size="11" font-weight="600">Duplicate</text>
+  <line x1="130" y1="136" x2="210" y2="136" stroke="#E2E8F0"/>
+  <text x="136" y="154" fill="#DC2626" font-family="Segoe UI" font-size="11" font-weight="600">Remove</text>
+
+  <!-- Card 2 -->
+  <rect x="32" y="176" width="186" height="40" rx="7" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="44" y="200" fill="#334155" font-family="Segoe UI" font-size="11.5" font-weight="600">Markup 02</text>
+  <rect x="130" y="188" width="46" height="17" rx="4" fill="#EEF2F7"/>
+  <text x="153" y="200" text-anchor="middle" fill="#475569" font-family="Segoe UI" font-size="9.5">Bottom</text>
+  <circle cx="200" cy="191" r="1.6" fill="#64748B"/><circle cx="200" cy="196" r="1.6" fill="#64748B"/><circle cx="200" cy="201" r="1.6" fill="#64748B"/>
+
+  <!-- Center: Plan Canvas -->
+  <rect x="244" y="20" width="374" height="300" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="266" y="48" width="330" height="244" rx="4" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5"/>
+  <!-- Placed Rebar on Plan -->
+  <path d="M 332 184 L 332 162 L 492 162 L 492 184" stroke="#DC2626" stroke-width="3" fill="none"/>
+  <line x1="412" y1="120" x2="412" y2="206" stroke="#0284C7" stroke-width="2"/>
+  <circle cx="412" cy="162" r="4.5" fill="#DC2626"/>
+  <rect x="446" y="128" width="118" height="24" rx="5" fill="#FEF3C7" stroke="#F59E0B"/>
+  <text x="505" y="144" text-anchor="middle" fill="#92400E" font-family="Segoe UI" font-size="10.5" font-weight="700">13-N12-200 T1</text>
+
+  <!-- Drag & Drop Curved Arrow -->
+  <path d="M 636 144 C 584 144, 578 162, 504 162" stroke="#005A9E" stroke-width="2.4" stroke-dasharray="5 3" fill="none"/>
+  <polygon points="498,162 508,156 508,168" fill="#005A9E"/>
+  <rect x="526" y="170" width="84" height="22" rx="11" fill="#005A9E"/>
+  <text x="568" y="185" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI" font-size="10" font-weight="700">Drag &amp; Drop</text>
+
+  <!-- Right Panel: Component Rebar Library -->
+  <rect x="632" y="20" width="228" height="300" rx="10" fill="#FFFFFF" stroke="#005A9E" stroke-width="1.8"/>
+  <rect x="632" y="20" width="228" height="72" rx="10" fill="#F8FAFC"/>
+  <line x1="632" y1="92" x2="860" y2="92" stroke="#E2E8F0"/>
+  <text x="646" y="42" fill="#0F172A" font-family="Segoe UI" font-size="12.5" font-weight="800">Component Rebar</text>
+  <rect x="646" y="54" width="136" height="26" rx="6" fill="#005A9E"/>
+  <text x="714" y="71" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI" font-size="10.5" font-weight="700">+ Create Component</text>
+  <rect x="790" y="54" width="56" height="26" rx="6" fill="#FFFFFF" stroke="#94A3B8"/>
+  <text x="818" y="71" text-anchor="middle" fill="#0F172A" font-family="Segoe UI" font-size="10.5" font-weight="700">JSON</text>
+
+  <!-- Component Card 1 -->
+  <rect x="644" y="104" width="204" height="62" rx="8" fill="#EFF6FF" stroke="#3B82F6"/>
+  <text x="656" y="124" fill="#0F172A" font-family="Segoe UI" font-size="11" font-weight="700">Straight Bar T1</text>
+  <text x="656" y="140" fill="#475569" font-family="Segoe UI" font-size="9.5">N12@200 • L=3200</text>
+  <rect x="796" y="120" width="42" height="24" rx="5" fill="#FFFFFF" stroke="#2563EB"/>
+  <text x="817" y="136" text-anchor="middle" fill="#005A9E" font-family="Segoe UI" font-size="10" font-weight="700">Draw</text>
+
+  <!-- Component Card 2 -->
+  <rect x="644" y="176" width="204" height="62" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="656" y="196" fill="#0F172A" font-family="Segoe UI" font-size="11" font-weight="700">U-Hook Bar T1</text>
+  <text x="656" y="212" fill="#475569" font-family="Segoe UI" font-size="9.5">N16@200 • Hook 250</text>
+  <rect x="796" y="192" width="42" height="24" rx="5" fill="#FFFFFF" stroke="#94A3B8"/>
+  <text x="817" y="208" text-anchor="middle" fill="#0F172A" font-family="Segoe UI" font-size="10" font-weight="700">Draw</text>
+
+  <!-- Component Card 3 -->
+  <rect x="644" y="248" width="204" height="60" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="656" y="268" fill="#0F172A" font-family="Segoe UI" font-size="11" font-weight="700">Hairpin Edge Bar</text>
+  <text x="656" y="284" fill="#475569" font-family="Segoe UI" font-size="9.5">N12@200 • Edge Bar</text>
+  <rect x="796" y="264" width="42" height="24" rx="5" fill="#FFFFFF" stroke="#94A3B8"/>
+  <text x="817" y="280" text-anchor="middle" fill="#0F172A" font-family="Segoe UI" font-size="10" font-weight="700">Draw</text>
+</svg>
