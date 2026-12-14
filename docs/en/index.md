@@ -2,38 +2,35 @@
 layout: home
 
 hero:
-  name: RAM Concept Hybrid Studio
-  text: Engineering User Guide
-  tagline: Revit-style post-tensioned slab modeling, reusable Component Rebar with Revit JSON export, paired .apex project files, and native RAM Concept 2025 PDF export.
+  name: RAM Concept Studio
+  text: Visual Quick Guide
+  tagline: Clear mindmaps, zero clutter — Revit-style PT tendons, drag-and-drop Component Rebar for Revit, and automatic .apex project files.
   image:
-    src: /images/hero-workspace.svg
-    alt: RAM Concept Hybrid Studio Workspace
+    src: /images/mindmap-overview.svg
+    alt: RAM Concept Studio Mindmap Overview
   actions:
     - theme: brand
-      text: Quick Start
+      text: 1-Minute Quick Start
       link: /en/guide/getting-started
     - theme: alt
-      text: .cpt + .apex Architecture
-      link: /en/guide/apex-project
-    - theme: alt
-      text: Shortcuts & Icons
+      text: Shortcuts Mindmap
       link: /en/guide/shortcuts
 
 features:
   - icon:
-      src: /images/pt-tendon-profile.svg
-    title: Revit-Style PT Tendon Drawing & Editing
-    details: Draw multi-span PT tendons (DT), Move (MV), Copy (CO), Align (AL), Trim/Extend (TR), Array (AR), Rotate (RO), Mirror (MM), and cut sections with inline mm editing.
+      src: /images/mindmap-apex.svg
+    title: Paired .cpt + .apex Project File
+    details: Open .cpt as usual. All Markups, 2D Rebar, sections, and pending sync changes are automatically saved in the matching .apex file.
   - icon:
-      src: /images/apex-sync-flow.svg
-    title: Paired .apex Project File & Background Sync
-    details: Automatically creates and loads a .apex sidecar alongside .cpt to store Markups, Component Rebar, Dimensions, Sections, Slab Colours, and pending RAM sync edits.
+      src: /images/mindmap-pt.svg
+    title: Fast PT Tendon Drawing & Editing
+    details: Draw new PT tendons (DT), Move (MV), Copy (CO), Align (AL), Trim (TR), and edit elevations right on 2D sections.
   - icon:
-      src: /images/component-rebar-anatomy.svg
-    title: Component Rebar & Revit JSON Export
-    details: Right-side rebar library with custom component creation, drag-and-drop or click-to-draw placement, and mm-coordinate JSON export ready for Revit redraw.
+      src: /images/mindmap-rebar.svg
+    title: Drag & Drop Component Rebar
+    details: Open the right-side rebar library, drag onto the plan or create custom components, and export JSON ready for Revit.
   - icon:
-      src: /images/modify-toolbar-icons.svg
-    title: Monochrome Toolbar & Revit Shortcuts
-    details: Crisp floating monochrome Modify bar, one-shot CAD/Revit object snaps, direct mm distance entry, and instant live VI / EN language switching.
+      src: /images/mindmap-shortcuts.svg
+    title: Familiar Two-Letter Shortcuts
+    details: Revit-style shortcuts, direct mm entry, and instant live VI / EN language switching.
 ---

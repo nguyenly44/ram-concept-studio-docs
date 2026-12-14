@@ -1,31 +1,24 @@
-# Markup & Component Rebar (Revit JSON)
-
-The **Markup** workspace enables 2D reinforcement detailing and design review over a halftone RAM Concept plan underlay without modifying the analysis model.
+# Markup & Component Rebar
 
 <figure class="doc-figure">
-  <img src="/images/component-rebar-anatomy.svg" alt="Component Rebar Geometry and Revit JSON Mapping" />
-  <figcaption>Complete parametric anatomy of a Rebar Component: representative bar, hooks, distribution range W, dimension line offset, and callout tag exported directly to Revit JSON.</figcaption>
+  <img src="/images/mindmap-rebar.svg" alt="Component Rebar Workflow Mindmap" />
+  <figcaption>1 button opens the right library → Drag &amp; drop or Draw → Create custom components → Export JSON for Revit.</figcaption>
 </figure>
 
-## 1. Markup Sheets
+## 30-Second Guide
 
-- Open **Markup → New Markup Sheet** to create independent sheets (`Top`, `Bottom`, `Shear`, `General`).
-- Click the **`⋮`** button on the right edge of any sheet card to **Duplicate** or **Remove** it.
+1. Open the **Markup** tab and click **`Component Rebar`** to open the **right-side panel**.
+2. **Place rebar** in 2 ways:
+   - **Drag & Drop** any card directly onto the plan.
+   - Or click **`Draw`** on a card to trace it manually.
+3. **Create your own**: Click **`+ Create Component`** to set size, spacing, bar length, hooks, bar line position, and dimension offset.
+4. **Send to Revit**: Click **`JSON`** at the top of the panel — Revit can read this file to redraw all bars, dimensions, and tags.
 
-## 2. Component Rebar Library (Right Panel)
+<figure class="doc-figure">
+  <img src="/images/component-rebar-anatomy.svg" alt="Component Rebar Dimensions and Dim Positions" />
+  <figcaption>Every dimension, hook, distribution range, and dimension offset is stored cleanly for Revit.</figcaption>
+</figure>
 
-1. Click **`Component Rebar`** on the **Markup** tab to toggle the right-side library panel.
-2. **Two ways to place components**:
-   - **Drag & Drop**: Drag any component card directly onto the plan canvas to place a complete rebar cluster with its configured bar length, distribution width, dim offset, and tag.
-   - **Click `Draw`**: Activates interactive drawing preloaded with that component's specification.
-3. **Create Custom Components (`+ Create Component`)**:
-
-| Group | Parameters | Role in Revit JSON |
-|---|---|---|
-| **Rebar Spec** | Name, Shape (`Straight / HookStart / HookBoth / Cranked / Hairpin / Diagonal`), Layer (`T1/T2/B1/B2/Extra`), Diameter, Spacing Mode | Maps directly to Revit Rebar Shape, Bar Type, and quantity |
-| **Geometry Dimensions** | Bar Length (`mm`), Distribution Width (`mm`), Start/End Hook (`mm`), Concrete Cover (`mm`) | Generates exact `barLinePointsMm[]` and `distributionLineMm[]` |
-| **Bar Line, Dim & Tag** | Bar Line Ratio (`0.0 – 1.0`), Dim Placement (`Above/Below/Left/Right/Center`), Dim Offset (`mm`), Tag Offset (`X/Y mm`) | Recreates Detail Lines, Dimensions, and Rebar Tags cleanly in Revit |
-
-## 3. Export Revit-Ready JSON
-
-Click **`JSON`** at the top of the **Component Rebar** panel to export `.revit-rebar.json` (units: `mm`) containing exact coordinates for every placed bar polyline, distribution line, dimension, and callout tag.
+::: tip Markup Sheet Menu
+Click the **`⋮`** icon on the right edge of any sheet card to **Duplicate** or **Remove** it.
+:::

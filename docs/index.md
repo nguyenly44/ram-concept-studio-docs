@@ -2,38 +2,35 @@
 layout: home
 
 hero:
-  name: RAM Concept Hybrid Studio
-  text: Tài liệu kỹ thuật & Hướng dẫn sử dụng
-  tagline: Môi trường thiết kế sàn dự ứng lực PT tốc độ cao kiểu Revit — tích hợp Component Rebar xuất JSON sang Revit, tệp đồng hành .apex và xuất báo cáo PDF native RAM Concept 2025.
+  name: RAM Concept Studio
+  text: Hướng dẫn sử dụng nhanh
+  tagline: Nhìn sơ đồ là hiểu ngay — Vẽ cáp PT kiểu Revit, Component Rebar kéo thả sang Revit, tự động lưu bằng file .apex.
   image:
-    src: /images/hero-workspace.svg
-    alt: RAM Concept Hybrid Studio Workspace
+    src: /images/mindmap-overview.svg
+    alt: Sơ đồ Mindmap tổng quan RAM Concept Studio
   actions:
     - theme: brand
-      text: Bắt đầu nhanh
+      text: Bắt đầu trong 1 phút
       link: /guide/getting-started
     - theme: alt
-      text: Sơ đồ .cpt + .apex
-      link: /guide/apex-project
-    - theme: alt
-      text: Bảng phím tắt & Icon
+      text: Sơ đồ phím tắt
       link: /guide/shortcuts
 
 features:
   - icon:
-      src: /images/pt-tendon-profile.svg
-    title: Vẽ mới & Chỉnh sửa cáp PT kiểu Revit
-    details: Vẽ mới sợi PT nhiều nhịp (DT), Move (MV), Copy (CO), Align (AL), Trim/Extend (TR), Array (AR), Rotate (RO), Mirror (MM) và cắt mặt cắt dọc cáp sửa cao độ trực tiếp.
+      src: /images/mindmap-apex.svg
+    title: File .cpt + .apex tự ghi nhớ
+    details: Mở file RAM như bình thường. Mọi Markup, thép 2D, mặt cắt và chỉnh sửa chờ đồng bộ đều tự lưu vào file .apex cùng thư mục.
   - icon:
-      src: /images/apex-sync-flow.svg
-    title: Tệp dự án đồng hành .apex + Sync nền
-    details: Tự động tạo và nạp tệp .apex cùng thư mục với .cpt để lưu toàn bộ Markup, Component Rebar, Dim, Section Cut, màu sàn và hàng đợi đồng bộ RAM.
+      src: /images/mindmap-pt.svg
+    title: Vẽ & Sửa cáp PT cực nhanh
+    details: Vẽ mới sợi PT (DT), dời (MV), copy (CO), gióng hàng (AL), cắt/kéo dài (TR) và cắt mặt cắt sửa cao độ trực tiếp.
   - icon:
-      src: /images/component-rebar-anatomy.svg
-    title: Component Rebar & Xuất JSON Revit
-    details: Thư viện component thép bên phải, tự tạo component mới với kích thước, móc, vị trí thanh và dim; kéo thả hoặc click vẽ, xuất JSON đơn vị mm cho Revit.
+      src: /images/mindmap-rebar.svg
+    title: Component Rebar kéo thả
+    details: Mở bảng thép bên phải, kéo thả vào mặt bằng hoặc tự tạo component mới, xuất file sang Revit vẽ lại ngay.
   - icon:
-      src: /images/modify-toolbar-icons.svg
-    title: Thanh công cụ & Phím tắt chuyên nghiệp
-    details: Thanh Modify nổi đơn sắc, bắt điểm thông minh kiểu Revit/CAD, nhập khoảng cách mm trực tiếp và hỗ trợ song ngữ Tiếng Việt / English tức thì.
+      src: /images/mindmap-shortcuts.svg
+    title: Phím tắt 2 chữ cái quen thuộc
+    details: Dùng đúng phím tắt kiểu Revit, nhập khoảng cách mm trực tiếp, hỗ trợ đổi Tiếng Việt / English tức thì.
 ---

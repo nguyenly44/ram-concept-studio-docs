@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" fill="none">
+  <rect width="900" height="320" rx="16" fill="#F8FAFC" stroke="#E2E8F0"/>
+
+  <!-- Step Flow Mindmap -->
+  <rect x="30" y="106" width="180" height="108" rx="14" fill="#7C3AED"/>
+  <text x="120" y="148" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI" font-size="15" font-weight="800">Component</text>
+  <text x="120" y="169" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI" font-size="15" font-weight="800">Rebar</text>
+  <text x="120" y="193" text-anchor="middle" fill="#EDE9FE" font-family="Segoe UI" font-size="10.5">1 nút mở bảng bên phải</text>
+
+  <!-- Branches -->
+  <path d="M210 132 C 266 132, 272 64, 326 64" stroke="#0284C7" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M210 160 H326" stroke="#EA580C" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M210 188 C 266 188, 272 256, 326 256" stroke="#059669" stroke-width="2.8" stroke-linecap="round"/>
+
+  <!-- Branch 1: Use -->
+  <rect x="328" y="34" width="234" height="60" rx="12" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.8"/>
+  <text x="445" y="59" text-anchor="middle" fill="#0369A1" font-family="Segoe UI" font-size="12.5" font-weight="700">1. Đặt nhanh lên mặt bằng</text>
+  <text x="445" y="79" text-anchor="middle" fill="#475569" font-family="Segoe UI" font-size="11">Kéo thả trực tiếp hoặc bấm Vẽ</text>
+
+  <!-- Branch 2: Create -->
+  <rect x="328" y="130" width="234" height="60" rx="12" fill="#FFFFFF" stroke="#EA580C" stroke-width="1.8"/>
+  <text x="445" y="155" text-anchor="middle" fill="#C2410C" font-family="Segoe UI" font-size="12.5" font-weight="700">2. Tự tạo Component mới</text>
+  <text x="445" y="175" text-anchor="middle" fill="#475569" font-family="Segoe UI" font-size="11">Kích thước • Móc • Vị trí thép • Dim</text>
+
+  <!-- Branch 3: Export -->
+  <rect x="328" y="226" width="234" height="60" rx="12" fill="#FFFFFF" stroke="#059669" stroke-width="1.8"/>
+  <text x="445" y="251" text-anchor="middle" fill="#047857" font-family="Segoe UI" font-size="12.5" font-weight="700">3. Xuất JSON sang Revit</text>
+  <text x="445" y="271" text-anchor="middle" fill="#475569" font-family="Segoe UI" font-size="11">Revit đọc file là vẽ lại ngay</text>
+
+  <!-- Right Result Pill -->
+  <path d="M562 64 C 616 64, 622 145, 672 145" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="4 4"/>
+  <path d="M562 160 H672" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="4 4"/>
+  <path d="M562 256 C 616 256, 622 175, 672 175" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="4 4"/>
+
+  <rect x="674" y="106" width="194" height="108" rx="14" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+  <text x="771" y="144" text-anchor="middle" fill="#047857" font-family="Segoe UI" font-size="13.5" font-weight="800">Lưu tự động</text>
+  <text x="771" y="166" text-anchor="middle" fill="#065F46" font-family="Segoe UI" font-size="11.5">trong file .apex</text>
+  <text x="771" y="190" text-anchor="middle" fill="#047857" font-family="Segoe UI" font-size="10.5">Mở lại dự án còn nguyên</text>
+</svg>
