@@ -52,7 +52,7 @@ export default function EnglishHomePage() {
             href="/docs/en"
             className="rounded-lg bg-[#005A9E] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#0369A1]"
           >
-            1-Minute Quick Start
+            Quick Start
           </Link>
           <Link
             href="/docs/en/shortcuts"

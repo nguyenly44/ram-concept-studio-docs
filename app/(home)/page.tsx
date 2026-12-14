@@ -49,7 +49,7 @@ export default function HomePage() {
           href="/docs"
           className="rounded-lg bg-[#005A9E] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#0369A1]"
         >
-          Bắt đầu trong 1 phút
+          Bắt đầu nhanh
         </Link>
         <Link
           href="/docs/shortcuts"
